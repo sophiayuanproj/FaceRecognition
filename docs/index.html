@@ -26,7 +26,7 @@
     <div class="container hero-grid">
       <div>
         <p class="eyebrow">UCLA ECE M202A / CS M213A · Fall 2026</p>
-        <h1 id="project-title">Scene-gated face detection on a wearable microcontroller</h1>
+        <h1 id="project-title">Power-aware face identification on Nicla Vision</h1>
         <p class="lead">Can a camera skip redundant inference and still catch the same encounters? We built a local Nicla Vision pipeline and measured the power–response tradeoff.</p>
         <p class="byline">Omri Steinberg-Tatman and Sophia Yuan</p>
         <div class="actions">
@@ -81,7 +81,7 @@
         <li><strong>Schedule</strong><span>Fixed processing or a scene-change / periodic check</span></li>
         <li><strong>Detect</strong><span>Native OpenMV Haar face box</span></li>
         <li><strong>Crop</strong><span>Valid 96 × 96 model input</span></li>
-        <li><strong>Infer &amp; record</strong><span>Compact INT8 embedding and encounter telemetry</span></li>
+        <li><strong>Identify &amp; record</strong><span>Compact INT8 embedding, gallery match and encounter</span></li>
       </ol>
       <div class="two-column">
         <div>
@@ -89,8 +89,8 @@
           <p>Live inference, video with inference, one photo per confirmed encounter, bounded on-board photo storage, and duplicate-safe USB import are implemented. The gallery supports explicit manual filing under Person 1–5 and Other.</p>
         </div>
         <div>
-          <h3>Current scope</h3>
-          <p>R19 runs identity inference with known-person acceptance disabled. The compact recognition models had limited acceptance on held-out crops, so the final study follows the original proposal's adaptive face-detection fallback.</p>
+          <h3>Five-person gallery</h3>
+          <p>New application deployments match faces to five enrolled QMUL-SurvFace identities or return Other or Uncertain. The power benchmark ran the identity model with known-person accepts suppressed. Live identity accuracy remains an open test.</p>
         </div>
       </div>
       <p class="small">On-board storage and import passed with USB power and a detached host serial connection. A physical power-bank boot rehearsal remains pending. Photo saving was disabled during the power comparison.</p>

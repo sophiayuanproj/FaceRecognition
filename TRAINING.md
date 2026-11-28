@@ -2,7 +2,7 @@
 
 The current Nicla application, the research trainers, and the result-analysis code are included in this clone. Run commands from the repository root, which contains `FaceRecognition/`, `workflow/`, `detector/`, and `work/`.
 
-The device uses the adaptive face-detection fallback described in [START_HERE.md](START_HERE.md). Its compact identity model executes with known-person acceptance disabled. Retraining produces a new experimental candidate that needs its own calibration and device checks before deployment. The historical host crop diagnostic and the current device use different identity pipelines.
+The application profile runs the compact INT8 identity model with calibrated gallery matching. The historical R19 power study used a profile that suppressed known-person acceptance. Retraining produces a new experimental candidate that needs its own calibration and device checks before deployment. See [deployment profiles](DEPLOYMENT.md).
 
 ## Set up the training environment
 

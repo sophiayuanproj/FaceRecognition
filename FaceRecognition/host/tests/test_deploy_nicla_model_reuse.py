@@ -8,7 +8,7 @@ import sys
 import tempfile
 import types
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -47,11 +47,111 @@ class NiclaModelReusePayloadTests(unittest.TestCase):
             manifest = json.loads(payload["models/deployment-v1/integration_manifest.json"].read_text())
             self.assertEqual(config["detection"], DEPLOY.NATIVE_HAAR_CONTRACT)
             self.assertTrue(config["identity"]["small"]["acceptance_uses_calibrated_cutoff"])
-            self.assertFalse(config["identity"]["allow_known_identity_acceptance"])
+            self.assertTrue(config["identity"]["allow_known_identity_acceptance"])
             self.assertEqual(manifest["runtime_config"]["sha256"], DEPLOY.sha256(payload["runtime_config.json"]))
         baseline = json.loads((ROOT / "firmware/runtime_config.json").read_text())
         self.assertEqual(baseline["detection"]["backend"], "trained_gray_fomo")
         self.assertNotEqual(DEPLOY.default_release_id(), DEPLOY.default_release_id(detector_backend="gray_haar_box"))
+
+    def test_r19_opt_out_reproduces_the_frozen_configuration_bytes(self):
+        # A software regression check, not another physical power result.
+        bench = ROOT.parent / "bench/release/runtime_config.json"
+        if not bench.is_file():
+            self.skipTest("frozen bench configuration belongs to the repository checkout")
+        with tempfile.TemporaryDirectory() as temporary:
+            payload = DEPLOY.make_payload(
+                "/flash/releases/haar-sightings-r19-20261111", temporary,
+                model_asset_root="/flash/releases/haar-box-r3-20261110",
+                detector_backend="gray_haar_box", haar_distance_roi=True,
+                haar_local_contrast=True, haar_walking_zoom=True, haar_responsive=True,
+                haar_close_face=True, haar_fast_live=True, compact=True,
+                enable_battery_sightings=True, disable_known_identity_acceptance=True)
+            self.assertEqual(payload["runtime_config.json"].read_bytes(), bench.read_bytes())
+            config = json.loads(payload["runtime_config.json"].read_text())
+            self.assertIs(config["identity"]["allow_known_identity_acceptance"], False)
+            manifest = json.loads(payload["models/deployment-v1/integration_manifest.json"].read_text())
+            self.assertEqual(manifest["runtime_config"]["sha256"], DEPLOY.sha256(bench))
+
+    def test_app_and_benchmark_payloads_only_change_the_acceptance_flag(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            app_dir, bench_dir = Path(temporary) / "app", Path(temporary) / "bench"
+            app_dir.mkdir()
+            bench_dir.mkdir()
+            app = DEPLOY.make_payload("/flash/releases/test-app", app_dir,
+                                     detector_backend="gray_haar_box")
+            bench = DEPLOY.make_payload("/flash/releases/test-app", bench_dir,
+                detector_backend="gray_haar_box", disable_known_identity_acceptance=True)
+            app_config = json.loads(app["runtime_config.json"].read_text())
+            bench_config = json.loads(bench["runtime_config.json"].read_text())
+            self.assertIs(app_config["identity"].pop("allow_known_identity_acceptance"), True)
+            self.assertIs(bench_config["identity"].pop("allow_known_identity_acceptance"), False)
+            self.assertEqual(app_config, bench_config)
+            for name in DEPLOY.MODEL_NAMES:
+                if name != "integration_manifest.json":
+                    self.assertEqual(app["models/deployment-v1/" + name].read_bytes(),
+                                     bench["models/deployment-v1/" + name].read_bytes())
+        self.assertNotEqual(
+            DEPLOY.default_release_id(detector_backend="gray_haar_box"),
+            DEPLOY.default_release_id(detector_backend="gray_haar_box",
+                                     disable_known_identity_acceptance=True))
+
+    def test_enabled_firmware_scorer_accepts_known_and_rejects_other_fixture(self):
+        # Exercise the actual MicroPython-compatible scorer with synthetic
+        # orthogonal vectors. This proves contracts, not real-camera accuracy.
+        spec = importlib.util.spec_from_file_location("deploy_test_contracts", ROOT / "firmware/identity_contracts.py")
+        contracts = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(contracts)
+        unit = lambda axis: [float(index == axis) for index in range(64)]
+        entries = [{"identity_id": "K%02d" % (index + 1),
+                    "vectors": {"fixture": unit(index)}} for index in range(5)]
+        known = contracts.gallery_decision(unit(0), entries, 0.9913240075111389, .025,
+            expected_model_id="fixture", acceptance_uses_calibrated_cutoff=True)
+        other = contracts.gallery_decision(unit(5), entries, 0.9913240075111389, .025,
+            expected_model_id="fixture", acceptance_uses_calibrated_cutoff=True)
+        self.assertEqual((known["status"], known["identity_id"]), ("KNOWN_IDENTITY", "K01"))
+        self.assertEqual((other["status"], other["identity_id"]), ("OTHER", None))
+        self.assertIs(contracts.gate_unqualified_identity(known, True), known)
+        self.assertIs(contracts.gate_unqualified_identity(other, True), other)
+        suppressed = contracts.gate_unqualified_identity(known, False)
+        self.assertEqual((suppressed["status"], suppressed["identity_id"]), ("UNCERTAIN", None))
+        self.assertEqual(suppressed["candidate_identity_id"], "K01")
+        self.assertIs(contracts.gate_unqualified_identity(other, False), other)
+
+    def test_center_crop_diagnostic_never_scores_or_accepts_with_app_gate_enabled(self):
+        runtime_path = ROOT / "firmware/main.py"
+        runtime = next(node for node in ast.parse(runtime_path.read_text()).body
+                       if isinstance(node, ast.ClassDef) and node.name == "NiclaRuntime")
+        runtime.body = [node for node in runtime.body if isinstance(node, ast.FunctionDef)
+                        and node.name == "_run_no_face_identity_probe"]
+        namespace = {"time": types.SimpleNamespace(ticks_us=lambda: 0, ticks_diff=lambda a, b: a - b),
+            "gc": types.SimpleNamespace(mem_free=lambda: 100000),
+            "_finite_stats": lambda crop: (100, 20),
+            "crop_for_boundary_policy": lambda *args: ((72, 72, 96, 96), None)}
+        exec(compile(ast.Module(body=[runtime], type_ignores=[]), str(runtime_path), "exec"), namespace)
+        app = namespace["NiclaRuntime"]()
+        app.config = {"identity": {"allow_known_identity_acceptance": True,
+            "crop": {"side_window_px": 96}, "small": {"model_id": "fixture", "model_sha256": "a" * 64}},
+            "models": {}}
+        app.policy = {"identity_backend": "small"}
+        app.one_shot_identity_probe_slot = "small"
+        app.model_override = None
+        app.gallery = None
+        app.frame_index = 1
+        app.pool = types.SimpleNamespace(cache=[], clear=Mock())
+        app.telemetry = types.SimpleNamespace(emit=Mock())
+        app._copy_identity_crop = Mock(return_value=object())
+        app._predict_identity = Mock(return_value=([1.0] + [0.0] * 63,
+            {"model_id": "fixture", "input_sha256": "b" * 64, "output_length": 64}))
+        app._emit_identity_model_output = Mock()
+        app._identity_decision = Mock(side_effect=AssertionError("diagnostics must not score identities"))
+        fields = {}
+        self.assertFalse(app._run_no_face_identity_probe(object(), 240, 240, fields))
+        self.assertEqual(fields["identity_diagnostic_result"]["status"], "INFERENCE_ONLY")
+        self.assertIs(fields["identity_acceptance_enabled"], False)
+        app._identity_decision.assert_not_called()
+        event = app.telemetry.emit.call_args.args[1]
+        self.assertIs(event["identity_decision_performed"], False)
+        self.assertIs(event["identity_acceptance_enabled"], False)
 
     def test_device_firmware_hash_contract_covers_boot_source_and_mpy(self):
         release_root = "/flash/releases/face-v1-test-firmware-hash"
@@ -332,7 +432,8 @@ class NiclaModelReusePayloadTests(unittest.TestCase):
                     patch.object(DEPLOY, "assert_no_mounted_openmv_disk"), \
                     patch.object(DEPLOY, "readback_existing", side_effect=readback), \
                     patch.object(DEPLOY, "read_promoted_metadata", return_value=(metadata, {
-                        "detection": {"backend": "trained_gray_fomo"}})), \
+                        "detection": {"backend": "trained_gray_fomo"},
+                        "identity": {"allow_known_identity_acceptance": False}})), \
                     patch.object(DEPLOY, "remote_sha", side_effect=lambda _port, name: digest(remote[name])), \
                     patch.object(DEPLOY, "invoke", side_effect=invoke), \
                     patch.object(DEPLOY, "ensure_remote_directory") as ensure, \
@@ -355,6 +456,7 @@ class NiclaModelReusePayloadTests(unittest.TestCase):
             self.assertEqual(result["resumed_from_target_sha256"], digest(target.read_bytes()))
             self.assertEqual(result["payload_allocated_bytes"], 0)
             self.assertEqual(result["port_used"], "rebound")
+            self.assertIs(result["known_acceptance_enabled"], False)
             self.assertTrue(result["post_promotion_hashes_all_match"])
 
     def test_resume_rejects_changed_active_pointer(self):

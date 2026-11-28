@@ -1,4 +1,4 @@
-# Scene-gated face detection on a wearable microcontroller
+# Power-aware face identification on Nicla Vision
 
 **A paired power and latency study on the Arduino Nicla Vision**
 
@@ -6,7 +6,7 @@ Omri Steinberg-Tatman and Sophia Yuan · UCLA Embedded Systems · Fall 2026
 
 [Project and full report](https://sophiayuanproj.github.io/FaceRecognition/) · [Paper PDF](https://sophiayuanproj.github.io/FaceRecognition/downloads/P04_Final_Report.pdf) · [Presentation](https://sophiayuanproj.github.io/FaceRecognition/downloads/P04_Final_Presentation.pdf) · [Quick start](#quick-start) · [Training](TRAINING.md) · [Reproduce the measurements](evidence/README.md)
 
-Wearable cameras spend energy processing many nearly identical frames. We built a camera pipeline that uses scene changes to decide when to run face detection and downstream inference. The Nicla performs inference on the board, while a local dashboard displays the camera stream, frame-linked results, and saved encounters.
+Wearable cameras spend energy processing many nearly identical frames. We built a camera pipeline that uses scene changes to decide when to run face detection and downstream identification. The Nicla compares the detected face with a fixed gallery, and the local dashboard displays the camera stream, frame-linked decisions, and saved encounters.
 
 In paired comparisons on the same board and video workload, scene gating reduced mean input power by **7.28%**, with **75% scripted face-episode coverage** in both policies. Both matched the same three of four clip segments. The tradeoff was a longer delay before the first matched face.
 
@@ -23,7 +23,7 @@ The experiment compared four workloads on a repeated 29-second clip. Each accept
 
 ¹ Among matched episodes. Both full pipelines missed the far-outdoor segment in every block.
 
-The paired mean saving was **49.54 mW**, with a 95% t interval of **46.97–52.12 mW**. Both modes used the same awake camera, configured 250 ms capture interval, Haar face detector, and small INT8 identity model. Scene gating skipped detector and downstream work during quiet periods, with periodic checks. The dashboard's fast live policy is a separate configuration.
+The paired mean saving was **49.54 mW**, with a 95% t interval of **46.97–52.12 mW**. Both modes used the same awake camera, configured 250 ms capture interval, Haar face detector, and small INT8 identity model. Scene gating skipped detector and downstream work during quiet periods, with periodic checks. The measured R19 configuration ran identity inference and suppressed known-person accepts.
 
 <details>
 <summary>View the paired power result</summary>
@@ -43,14 +43,24 @@ flowchart LR
     B -->|No| A
     C -->|Face found| D[Crop and run identity model]
     C -->|No face| A
-    D --> E[Record result and encounter]
+    D --> E[Match gallery and record encounter]
     E --> F[Local dashboard or on-board photo queue]
     E --> A
 ```
 
 The dashboard shows the live image, detector box, crop, identity-stage output, timing, and errors for the same device frame. It supports video with inference and one saved photo per confirmed encounter. Saved photos can be browsed by **Person 1–5** and **Other**, with explicit manual assignments. On-board photos can be imported after reconnecting over USB.
 
-The current **R19** release executes the identity model with automatic known-person acceptance disabled. Reliable recognition across camera conditions remains an open result. Manual gallery assignments organize photos and have their own labels. The measured power result evaluates the adaptive face-detection fallback in the [original proposal](proposal-final.md).
+New Haar application deployments enable known-person acceptance. The Nicla compares its 64-dimensional embedding with a fixed five-person gallery. A score that meets the recorded cutoff can return a person ID. Other and Uncertain are possible outcomes. Device matches and manual gallery assignments have separate labels. The compact model's historical host crop benchmark scored 3.5% correct known acceptance. Camera-domain identity accuracy for the enabled deployment still needs validation.
+
+| Application label | Gallery key | QMUL-SurvFace ID |
+| --- | --- | --- |
+| Person 1 | K01 | 10447 |
+| Person 2 | K02 | 9889 |
+| Person 3 | K03 | 10631 |
+| Person 4 | K04 | 10554 |
+| Person 5 | K05 | 9452 |
+
+These are pseudonymous dataset subjects. Other is a rejection category. The [roster manifest](work/project-finish-v4/data/roster.json) records the source IDs.
 
 ## Quick start
 
@@ -79,7 +89,7 @@ sh FaceRecognition/bin/nicla-control-center --open-browser
 
 Open the exact localhost URL printed by the launcher. Connect the Nicla with a USB data cable, select **Connect / claim control**, and choose **Start processing**. Close other serial clients before connecting. FNIRSI meter support is available on Windows. [Operator guide](FaceRecognition/control_center/README.md)
 
-An existing R19 board can connect directly. For a replacement board or firmware recovery, follow [DEPLOYMENT.md](DEPLOYMENT.md). To update an existing clone, save your local changes and run `git pull --ff-only`.
+An existing R19 board can connect directly. Install the updated application profile to enable known-person acceptance on that board. See [deployment and smoke test](DEPLOYMENT.md). To update an existing clone, save your local changes and run `git pull --ff-only`.
 
 ## Encounters and offline capture
 

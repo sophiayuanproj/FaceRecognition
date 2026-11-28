@@ -64,7 +64,7 @@
         <h2>Research question and scope</h2>
         <p>Can a wearable microcontroller reduce camera-processing energy by adapting inference to the scene while preserving face encounters? We measure the resulting response-delay tradeoff. The embedded constraint is the combined cost of an awake camera, repeated detection, downstream inference, and the memory available to an on-device pipeline.</p>
         <p>The original proposal included recognition of a small enrolled group, model quantization, and adaptive sensing. It also specified adaptive face detection as the fallback if reliable recognition proved impractical. The compact models executed, but their open-set recognition results were weak. We therefore evaluated scene gating using the same detector and small model under both full policies. The recognition and compression studies remain part of the evidence for that scope decision.</p>
-        <p>The final capability is a face-processing and encounter-review prototype with measured power, coverage, and response time. General enrollment, multi-person tracking, and IR night operation were outside the required demonstration.</p>
+        <p>The prototype supports five-person identification and encounter review in the updated application profile. The experiment measured power, detection coverage, and response time on the R19 bench configuration. General enrollment, multi-person tracking, and IR night operation were outside the required demonstration.</p>
       </section>
 
       <section id="related">
@@ -86,7 +86,7 @@
           <li><strong>Embed</strong><span>INT8, 64 dimensions</span></li>
         </ol>
         <p>The host pairs each camera JPEG with its device result using boot ID, frame ID, and a JPEG digest. The localhost dashboard displays the associated image, detector region, crop, model output, timing, and errors. With photo saving enabled, it stores one image per confirmed encounter and avoids repeated saves during a continuous face hold. Photo saving was disabled during the power experiment.</p>
-        <div class="note"><p>R19 executes the identity stage with automatic known-person acceptance disabled. The gallery's Person 1–5 and Other categories support explicitly marked manual assignments.</p></div>
+        <div class="note"><p>The measured R19 profile ran the identity stage with known-person accepts suppressed. The updated application profile enables calibrated matching to five enrolled identities. The gallery distinguishes labels from the board and manual assignments. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/DEPLOYMENT.md">Application deployment</a></p></div>
         <h3>Fixed and scene-gated policies</h3>
         <p>Both full policies use the same configured 250 ms processing interval, camera settings, image-quality check, native Haar detector, and embedding model. The camera stays awake and the IMU motion gate stays disabled. The fixed policy runs detection on every eligible frame.</p>
         <p>The scene-gated policy compares the current grayscale mean and standard deviation with the frame at the most recent detector call. A mean change of at least 8 intensity levels or a spread change of at least 6 triggers a check after a 500 ms holdoff. The change latch clears once the differences return to 4 and 3 or less. The first eligible frame and roughly 2 seconds without a detector call also trigger a check. Each detector call refreshes the reference. Actual execution depends on frame availability and image quality.</p>

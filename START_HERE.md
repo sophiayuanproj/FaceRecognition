@@ -8,4 +8,4 @@
 - Use [WINDOWS_VIDEO_POWER_BENCH.md](WINDOWS_VIDEO_POWER_BENCH.md) for metered experiments.
 - Read [engineering handoff](docs/development/AGENT_HANDOFF.md) before automated device work.
 
-Current engineering release is R19 with the November 16 gallery and import changes. Automatic known-person acceptance remains disabled. The physical battery rehearsal remains pending. Source and deployment assets are now maintained in this Git repository.
+New application deployments enable matching against the five enrolled gallery entries. The measured R19 bench profile suppresses known-person accepts. Install the application profile to enable identification on an existing bench board. [Deployment and smoke test](DEPLOYMENT.md)

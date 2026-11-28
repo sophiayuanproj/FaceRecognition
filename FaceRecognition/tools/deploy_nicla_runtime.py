@@ -137,7 +137,7 @@ def release_inputs():
 def default_release_id(model_asset_root=None, detector_backend=None, haar_distance_roi=False,
                        haar_local_contrast=False, haar_walking_zoom=False, haar_responsive=False,
                        haar_close_face=False, haar_fast_live=False, compact=False,
-                       enable_battery_sightings=False):
+                       enable_battery_sightings=False, disable_known_identity_acceptance=False):
     release_digest = hashlib.sha256()
     for path in sorted(release_inputs()):
         if not path.is_file():
@@ -149,6 +149,12 @@ def default_release_id(model_asset_root=None, detector_backend=None, haar_distan
     if detector_backend:
         release_digest.update(b"detector_backend\t" + detector_backend.encode("ascii") + b"\n")
         release_digest.update(json.dumps(NATIVE_HAAR_CONTRACT, sort_keys=True).encode("ascii"))
+    # Preserve the original Haar/R19 digest when its opt-out is selected.
+    # Normal app installs now differ in their acceptance behavior and identity.
+    if detector_backend == "gray_haar_box" and not disable_known_identity_acceptance:
+        release_digest.update(b"allow_known_identity_acceptance\ttrue\n")
+    elif detector_backend is None and disable_known_identity_acceptance:
+        release_digest.update(b"allow_known_identity_acceptance\tfalse\n")
     if haar_distance_roi:
         release_digest.update(json.dumps(HAAR_DISTANCE_PROFILE, sort_keys=True).encode("ascii"))
     if haar_local_contrast:
@@ -562,7 +568,8 @@ def read_promoted_metadata(port, receipt, backup_dir):
 def make_payload(release_root, temp_dir, model_asset_root=None, detector_backend=None,
                  haar_distance_roi=False, haar_local_contrast=False, haar_walking_zoom=False,
                  haar_responsive=False, haar_close_face=False, haar_fast_live=False,
-                 compact=False, enable_battery_sightings=False):
+                 compact=False, enable_battery_sightings=False,
+                 disable_known_identity_acceptance=False):
     stage = ROOT / "models/deployment-v1"
     model_asset_root = model_asset_root or release_root
     model_prefix = model_asset_root.rstrip("/") + "/models/deployment-v1"
@@ -641,9 +648,13 @@ def make_payload(release_root, temp_dir, model_asset_root=None, detector_backend
             config["default_policy"] = "F"
         config["models"]["release_detector_before_identity"] = True
         config["identity"]["small"]["acceptance_uses_calibrated_cutoff"] = True
-        config["identity"]["allow_known_identity_acceptance"] = False
+        config["identity"]["allow_known_identity_acceptance"] = True
     elif detector_backend is not None:
         raise ValueError("unsupported detector backend override")
+    # R19 benchmark reproduction retains its original acceptance suppression.
+    # This does not bypass the gallery, calibration, crop or diagnostic checks.
+    if disable_known_identity_acceptance:
+        config["identity"]["allow_known_identity_acceptance"] = False
     def rewrite(value):
         if isinstance(value, dict):
             return {k: rewrite(v) for k, v in value.items()}
@@ -744,12 +755,15 @@ def main():
         help="install verified bytecode without the four runtime source copies")
     parser.add_argument("--enable-battery-sightings", action="store_true",
         help="include the offline spool, reserve its flash budget and install the opt-in CDC-only USB boot hook")
+    parser.add_argument("--disable-known-identity-acceptance", action="store_true",
+        help="suppress known-person accepts for R19 benchmark reproduction; camera and policy settings must also match")
     args = parser.parse_args()
     resume = load_resume_target(args.resume_promoted) if args.resume_promoted else None
     if resume:
         if (args.release_id or args.reuse_models_from or args.detector_backend or args.compact or
                 args.enable_battery_sightings or args.haar_distance_roi or args.haar_local_contrast or
-                args.haar_walking_zoom or args.haar_responsive or args.haar_close_face or args.haar_fast_live):
+                args.haar_walking_zoom or args.haar_responsive or args.haar_close_face or args.haar_fast_live or
+                args.disable_known_identity_acceptance):
             parser.error("--resume-promoted takes the release configuration from the target manifest")
         args.release_id = resume["release_id"]
         args.compact = True
@@ -799,7 +813,8 @@ def main():
         model_asset_root = normalize_release_root(args.reuse_models_from) if args.reuse_models_from else None
         release_id = args.release_id or default_release_id(model_asset_root, args.detector_backend,
             args.haar_distance_roi, args.haar_local_contrast, args.haar_walking_zoom, args.haar_responsive,
-            args.haar_close_face, args.haar_fast_live, args.compact, args.enable_battery_sightings)
+            args.haar_close_face, args.haar_fast_live, args.compact, args.enable_battery_sightings,
+            args.disable_known_identity_acceptance)
         if not re.fullmatch(r"[A-Za-z0-9_-]{1,48}", release_id):
             raise ValueError("invalid release ID")
         release_root = "/flash/releases/" + release_id
@@ -834,9 +849,12 @@ def main():
         else:
             payload = make_payload(release_root, temp_dir, model_asset_root, args.detector_backend,
                 args.haar_distance_roi, args.haar_local_contrast, args.haar_walking_zoom, args.haar_responsive,
-                args.haar_close_face, args.haar_fast_live, args.compact, args.enable_battery_sightings)
+                args.haar_close_face, args.haar_fast_live, args.compact, args.enable_battery_sightings,
+                args.disable_known_identity_acceptance)
             installed_files = {name: {"sha256": sha256(path), "bytes": path.stat().st_size}
                                for name, path in payload.items()}
+            config = json.loads(payload["runtime_config.json"].read_text())
+        known_acceptance_enabled = config["identity"].get("allow_known_identity_acceptance", True) is True
         expected = {name: row["sha256"] for name, row in installed_files.items()}
         flash_result = invoke(args.port, "exec", "import os,sys; s=os.statvfs('/flash'); "
             "print('FLASH_FREE_BYTES',s[0]*s[3],s[0],getattr(sys.implementation,'_mpy',-1))")
@@ -867,6 +885,7 @@ def main():
             "flash_allocation_unit": block_bytes, "payload_allocated_bytes": allocated_bytes,
             "reserved_flash_bytes": reserve_bytes, "source_free": args.compact,
             "offline_sightings_enabled": args.enable_battery_sightings,
+            "known_acceptance_enabled": known_acceptance_enabled,
             "resumed_from_target_sha256": sha256(args.resume_promoted) if resume else None,
             "payload_bytes": payload_bytes}, indent=2) + "\n")
         assert_no_mounted_openmv_disk()
@@ -964,6 +983,7 @@ def main():
             "prior_target": prior, "startup_sha256": startup_digest,
             "source_free": args.compact, "offline_sightings_enabled": args.enable_battery_sightings,
             "battery_usb_boot": battery_hook,
+            "known_acceptance_enabled": known_acceptance_enabled,
             "resumed_from_target_sha256": sha256(args.resume_promoted) if resume else None,
             "rollback_release_id": rollback_release_id,
             "flash_free_bytes_before_install": free_bytes, "flash_allocation_unit": block_bytes,
@@ -976,6 +996,7 @@ def main():
     print(json.dumps({"status": "installed", "release_id": release_id,
         "release_root": release_root, "model_asset_root": model_asset_root or release_root,
         "backup_dir": str(backup_dir), "port_used": args.port,
+        "known_acceptance_enabled": known_acceptance_enabled,
         "reset": not args.no_reset, "physical_acceptance": "pending"}, indent=2))
 
 
