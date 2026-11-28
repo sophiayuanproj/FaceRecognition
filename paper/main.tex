@@ -44,7 +44,7 @@ A wearable camera can keep processing nearly identical frames between encounters
 \section{Introduction}
 A small camera often observes a static background for longer than it observes a face. A fixed processing cadence gives consistent opportunities to detect a new encounter, but it also repeatedly pays for detection during quiet intervals. A camera that first checks for changes in the image can spend less time running the detector. Global statistics can also miss subtle changes, including a face that covers a small part of the frame. Whether the shortcut pays off depends on the power that stays in the capture path and the delay a missed trigger introduces.
 
-We ask whether a scene-change policy can reduce \emph{board input power} while preserving the same face episodes as a fixed policy on a repeatable workload. We measure elapsed time to the first localized face and include stage controls to explain the power difference. The original proposal included recognizing a small enrolled group. Our compact models ran on the device, but crop benchmarks showed weak correct acceptance, so we used the stated adaptive face-detection fallback. The project contributed an on-device scheduler, a paired power and response study with raw-packet replay, and a USB demo that saves one image per detected encounter.
+We ask whether a scene-change policy can reduce \emph{board input power} while preserving the same face episodes as a fixed policy on a repeatable workload. We measure elapsed time to the first localized face and use stage controls to explain the power difference. We built a Nicla pipeline for detection, compact face embeddings, five-person gallery matching, and encounter logging. Weak acceptance in host crop benchmarks motivated the proposal's adaptive face-detection fallback for the controlled study. We contribute an on-device scheduler, a paired experiment with raw-packet replay, and a USB demonstration that saves one image per detected encounter.
 
 \section{Related work}
 NoScope couples difference detectors with specialized networks to avoid unnecessary video-query inference \cite{noscope}. Our scheduler uses grayscale statistics as a lightweight trigger before a single shared detector. ADMN adjusts compute across modalities and layers in response to input quality and resource constraints \cite{admn}. Our case keeps one camera active and changes the schedule of detector calls. Viola and Jones introduced the cascaded Haar-feature method underlying the native detector \cite{viola}. MobileNetV1 motivates the depthwise separable architecture of the small embedding model \cite{mobilenet}. QMUL-SurvFace provides low-resolution surveillance crops for the separate host recognition study \cite{survface}.
@@ -197,7 +197,9 @@ Detector calls fell by 67.9\% and embedding executions by 64.6\%. Every executed
 \end{figure*}
 
 \subsection{USB demonstration}
-The functional test on the Mac displayed three public portraits across ten distinct presentations. The dashboard saved one image per presentation, zero images in eleven blank intervals, and no duplicate during a 40-second hold. All ten saved images matched the corresponding device observation by boot ID, frame ID, and hash. Within the observed phases, 411 of 413 preview JPEGs linked to results. This establishes local encounter capture for the tested presentation setup. Windows testing verified USB import and deduplication on existing board photos.
+The USB test displayed three public portraits across ten distinct presentations on a Mac. The dashboard saved one image per presentation, zero images in eleven blank intervals, and no duplicate during a 40-second hold. All ten saved images matched their device observations by boot ID, frame ID, and hash. Within the observed phases, 411 of 413 preview JPEGs linked to results. Windows testing verified import and deduplication.
+
+The updated application deployment enables calibrated matching to five gallery entries and records the device decision with the encounter. The original R19 power study ran the embedding model with known-person accepts suppressed. Live recognition accuracy for the enabled configuration remains unmeasured.
 
 \subsection{Offline capture and battery}
 A later USB-powered check closed the host serial connection. Two separated encounters produced two on-board photos; reconnection imported both with matching checksums, and a second import added none. Another screen rehearsal saved four photos across four encounters, with none added during a hold or five blank intervals. Manual gallery labels do not count as recognition. These checks verify host-disconnected capture and import; physical power-bank boot and battery life remain unverified.
@@ -213,7 +215,7 @@ An earlier host diagnostic held MobileFaceNet fixed: FOMO-centered crops correct
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.72\textwidth]{figures/05_host_recognition.pdf}
-\caption{Separate recognition experiments on held-out host crops. Each model route was run with ten initializations using the same evaluation set. These results motivated disabling known identity acceptance for the device demo.}
+\caption{Separate recognition experiments on held-out host crops. Each model route used the same evaluation set and ten initializations. The measured R19 bench profile suppressed known-person accepts.}
 \label{fig:recognition}
 \end{figure*}
 
