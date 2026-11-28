@@ -6,3 +6,4 @@
 *.h5 binary
 *.onnx binary
 *.webm binary
+*.pdf binary
