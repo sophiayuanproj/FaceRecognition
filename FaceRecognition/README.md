@@ -28,7 +28,7 @@ For the camera dashboard without the meter packages, use `FaceRecognition\tools\
 
 Connect the Nicla using a data cable and select **Connect to device**. The UI shows the live image, frame-linked detector output, crop, identity-stage result, and timing. **Start processing** runs the device pipeline continuously. **Start saving** retains one local photo per confirmed face encounter.
 
-Before using a power bank, stop processing and arm offline capture. Reconnect later and choose **Import photos**. The gallery supports **Person 1–5**, **Other**, source filters, and manual filing. Manual labels organize retained photos. R19 keeps automatic known-person acceptance disabled.
+To prepare offline capture, stop processing and arm offline capture. After reconnecting, choose **Import photos**. The gallery supports **Person 1–5**, **Other**, source filters, and manual filing. New Haar deployments enable known-person acceptance. Device results and manual labels have separate sources. The measured R19 profile suppressed known-person accepts. Physical power-bank startup still needs testing.
 
 Local sightings, recording frames, and device locks are generated under `work/project-research-v5/private/`. Windows power captures are saved under `raw/dashboard-power/`. The repository excludes these generated folders. Historical replay and optional Mac host-reference workers require their research data and separate training environment.
 

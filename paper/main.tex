@@ -199,7 +199,7 @@ Detector calls fell by 67.9\% and embedding executions by 64.6\%. Every executed
 \subsection{USB demonstration}
 The USB test displayed three public portraits across ten distinct presentations on a Mac. The dashboard saved one image per presentation, zero images in eleven blank intervals, and no duplicate during a 40-second hold. All ten saved images matched their device observations by boot ID, frame ID, and hash. Within the observed phases, 411 of 413 preview JPEGs linked to results. Windows testing verified import and deduplication.
 
-The updated application deployment enables calibrated matching to five gallery entries and records the device decision with the encounter. The original R19 power study ran the embedding model with known-person accepts suppressed. Live recognition accuracy for the enabled configuration remains unmeasured.
+The updated application deployment uses the frozen score cutoff to match against five gallery entries and records the device decision with the encounter. The R19 power study ran the embedding model with known-person accepts suppressed. Preserving correct known accepts and unknown rejection, as proposed at the checkpoint, requires a separate paired live identity trial.
 
 \subsection{Offline capture and battery}
 A later USB-powered check closed the host serial connection. Two separated encounters produced two on-board photos; reconnection imported both with matching checksums, and a second import added none. Another screen rehearsal saved four photos across four encounters, with none added during a hold or five blank intervals. Manual gallery labels do not count as recognition. These checks verify host-disconnected capture and import; physical power-bank boot and battery life remain unverified.
@@ -210,7 +210,7 @@ The main recognition benchmark used SurvFace-derived \(96\times96\) grayscale cr
 
 The transfer models used Adam, cross-entropy, balanced batches of 24, a 64-unit ReLU embedding, and a six-logit head. Head training ran for up to six epochs at learning rates \(10^{-3}\) (\(\alpha=0.10\)) and \(5\times10^{-4}\) (\(\alpha=0.25\)); fine-tuning allowed 18 epochs at \(10^{-4}\), unfreezing the top 25\% and 50\%, respectively. The smaller route used no augmentation; the larger used the recorded mild grayscale augmentation. Stopping-role selection used patience three. INT8 conversion used up to 128 train-only representative crops; rejection thresholds were calibrated separately for each output backend before evaluation.
 
-An earlier host diagnostic held MobileFaceNet fixed: FOMO-centered crops correctly accepted 4 of 15 known development groups, versus 14 of 15 with YuNet alignment. Galleries and calibration were crop-specific. This reused-data host comparison motivated checking localization separately; it does not measure Nicla recognition accuracy.
+An earlier host diagnostic held MobileFaceNet fixed \cite{mobilefacenets}. FOMO-centered crops correctly accepted 4 of 15 known development groups and YuNet alignment accepted 14 of 15, using reused frames and crop-specific galleries and calibration. Chen et al. report 99.55\% on LFW pair verification. Our diagnostic and compact Nicla gallery measure correct accepted identities under different protocols. A numeric baseline requires common data, thresholds, and hardware.
 
 \begin{figure*}[t]
 \centering

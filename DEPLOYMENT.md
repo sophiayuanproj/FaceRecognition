@@ -8,13 +8,21 @@ Run `sh SETUP_MAC.command` on Mac or `SETUP_WINDOWS.cmd` on Windows from the rep
 
 For a needed install or recovery, use a compatible OpenMV Nicla with a readable `/flash/main.py`. Stop and close the dashboard and any serial clients. Discover the current device port with `python -m serial.tools.list_ports` using the environment's Python. On Mac that executable is `FaceRecognition/.venv-nicla/bin/python`. On Windows it is `FaceRecognition\.venv-nicla-windows\Scripts\python.exe`. Use the same executable to run `FaceRecognition/tools/deploy_nicla_runtime.py --help` and the installation command.
 
-For a self-contained installation with known-person identification enabled, run the following from the repository root. Replace `ACTUAL_PORT` with the current Nicla port. Use the Windows environment's Python path above for Windows.
+For a self-contained installation with known-person identification enabled, run the command for your operating system from the repository root. Replace `ACTUAL_PORT` with the current Nicla port, such as `/dev/cu.usbmodem…` on macOS or `COM3` on Windows.
+
+**macOS**
 
 ```sh
 FaceRecognition/.venv-nicla/bin/python FaceRecognition/tools/deploy_nicla_runtime.py \
   --port ACTUAL_PORT --detector-backend gray_haar_box --haar-distance-roi \
   --haar-local-contrast --haar-walking-zoom --haar-responsive --haar-close-face \
   --haar-fast-live --compact --enable-battery-sightings --keep-watchdog-fed
+```
+
+**Windows PowerShell**
+
+```powershell
+.\FaceRecognition\.venv-nicla-windows\Scripts\python.exe .\FaceRecognition\tools\deploy_nicla_runtime.py --port ACTUAL_PORT --detector-backend gray_haar_box --haar-distance-roi --haar-local-contrast --haar-walking-zoom --haar-responsive --haar-close-face --haar-fast-live --compact --enable-battery-sightings --keep-watchdog-fed
 ```
 
 The deployer gives this configuration its own release ID, verifies the model files and configuration by hash, and preserves rollback. The install receipt should report `known_acceptance_enabled: true`. Avoid Finder or Explorer copies to the board's flash.

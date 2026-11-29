@@ -1,8 +1,8 @@
 # Nicla firmware
 
-The current R19 application targets Arduino Nicla Vision with OpenMV 5.0.1. It captures camera frames, finds face regions with the configured Haar detector, crops the face, executes the compact INT8 identity model, and emits frame-linked decisions and timing. Automatic known-person acceptance is disabled in the R19 profile. Saved encounters can be organized manually in the local dashboard.
+The application targets Arduino Nicla Vision with OpenMV 5.0.1. It captures frames, finds face regions with Haar, crops the face, executes the compact INT8 identity model, and emits frame-linked decisions and timing. New Haar deployments enable known-person matches. The measured R19 profile suppressed known-person accepts. Saved encounters support manual organization in the local dashboard.
 
-Use the repository's [deployment and recovery guide](../../DEPLOYMENT.md) to install or restore the current application. It specifies all R19 Haar, compact-runtime, and offline-capture options. The base `runtime_config.json` retains the earlier FOMO defaults, which the deploy tool specializes when building an R19 release. Existing measured-release files and fingerprints are under [bench](../../bench/).
+Use the repository's [deployment and recovery guide](../../DEPLOYMENT.md) to install the application or reproduce the measured release. It specifies the Haar, compact-runtime, and offline-capture options. The base `runtime_config.json` retains the earlier FOMO defaults. The deploy tool specializes them for the selected profile. Measured-release files and fingerprints are under [bench](../../bench/).
 
 | File | Role |
 | --- | --- |
