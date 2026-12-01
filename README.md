@@ -4,7 +4,7 @@
 
 Omri Steinberg-Tatman and Sophia Yuan · UCLA Embedded Systems · Fall 2026
 
-[Project and full report](https://sophiayuanproj.github.io/FaceRecognition/) · [Paper PDF](https://sophiayuanproj.github.io/FaceRecognition/downloads/P04_Final_Report.pdf) · [Presentation](https://sophiayuanproj.github.io/FaceRecognition/downloads/P04_Final_Presentation.pdf) · [Quick start](#quick-start) · [Training](TRAINING.md) · [Reproduce the measurements](evidence/README.md)
+[Project and full report](https://sophiayuanproj.github.io/FaceRecognition/) · [Paper PDF](https://sophiayuanproj.github.io/FaceRecognition/downloads/P04_Final_Report.pdf) · [Final Google Slides (UCLA access)](https://docs.google.com/presentation/d/1iLH8Lgq8-CJcDHaLRV2LsrwlGtsxzQhTMOAYsEk2yN4/edit) · [Quick start](#quick-start) · [Training](TRAINING.md) · [Reproduce the measurements](evidence/README.md)
 
 Wearable cameras spend energy processing many nearly identical frames. We built a camera pipeline that uses scene changes to decide when to run face detection and downstream identification. The Nicla compares the detected face with a fixed gallery, and the local dashboard displays the camera stream, frame-linked decisions, and saved encounters.
 
