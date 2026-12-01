@@ -3,8 +3,8 @@
     "final_role_accessed": false,
     "historical_D_prototype_reproduced": false,
     "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/embedding_gallery_calibration.json",
-    "sha256": "c949cc0fa02740dfd21afde4b5755be789e9d34e02526f904defd290d823a137",
-    "threshold": 0.9913240075111389
+    "sha256": "e45f61dd61481e3b0b868483a958bbc4913d505df4cba03df46702060ad32f9c",
+    "threshold": 0.6499999761581421
   },
   "created_utc": "2026-10-30",
   "files": {
@@ -17,7 +17,7 @@
     "embedding_gallery_calibration.json": {
       "bytes": 13253,
       "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/embedding_gallery_calibration.json",
-      "sha256": "c949cc0fa02740dfd21afde4b5755be789e9d34e02526f904defd290d823a137"
+      "sha256": "e45f61dd61481e3b0b868483a958bbc4913d505df4cba03df46702060ad32f9c"
     },
     "identity_classifier_a025_int8.tflite": {
       "bytes": 327072,
@@ -35,7 +35,7 @@
   "gallery": {
     "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/fixed_roster_gallery.json",
     "prototype_sha256": "3321865cbe2a949aa683b58cbf8050a011af45e7288ee7276fbd595d94a71b85",
-    "sha256": "be32c3bea2d5911990f6cfa886318bb9ee808df6303485e89997c80a7c229cae",
+    "sha256": "95de9b16713905aef622ae1faa7ea0d55c7f7b951e8ababe75f3a4e96806fb77",
     "status": "ready"
   },
   "labels": {
@@ -54,7 +54,7 @@
   },
   "runtime_config": {
     "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/firmware/runtime_config.json",
-    "sha256": "de8d3110d5c25b98fbc3341f8936b3e4224b1535fece7ba98a53708ea583dd2b"
+    "sha256": "f2d98f2260ac3b76cfef161bfa18278846b22bd21e5ed27651214ac53b947a37"
   },
   "schema": "wearable-integration-artifacts-1",
   "source_receipts": {

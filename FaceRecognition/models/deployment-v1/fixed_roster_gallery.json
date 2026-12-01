@@ -2,8 +2,8 @@
   "calibration": {
     "role": "F refit on D threshold_calibration+unknown_calibration",
     "score": "maximum cosine to L2-normalized identity-mean prototype",
-    "threshold": 0.9913240075111389,
-    "threshold_source_sha256": "c949cc0fa02740dfd21afde4b5755be789e9d34e02526f904defd290d823a137",
+    "threshold": 0.6499999761581421,
+    "threshold_source_sha256": "e45f61dd61481e3b0b868483a958bbc4913d505df4cba03df46702060ad32f9c",
     "uncertainty_band": 0.025
   },
   "entries": [
