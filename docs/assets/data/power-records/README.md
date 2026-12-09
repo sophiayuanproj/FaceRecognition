@@ -1,6 +1,6 @@
 # Source records for the metered R19 comparison
 
-The three JSON files are unchanged members of the [original R19 power archive](https://github.com/sophiayuanproj/FaceRecognition/releases/download/research-assets-2026-11-22/Nicla_R19_Mac_Return_Belkin_10_Pairs_Final.zip), SHA-256 `66f9d14dd4b75b87d79d974cd28dc17492c5f3625db6edbc3255911e347e2356`.
+The three JSON files are unchanged members of the [original R19 power archive](../../../../evidence/archives.md#r19-raw-meter-archive "Archive availability, checksum, and published measurements"), SHA-256 `66f9d14dd4b75b87d79d974cd28dc17492c5f3625db6edbc3255911e347e2356`.
 
 | File | Original archive member | SHA-256 |
 |---|---|---|

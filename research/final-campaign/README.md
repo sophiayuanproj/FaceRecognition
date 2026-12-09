@@ -2,7 +2,7 @@
 
 **To use the camera today**, install the model already in `registered_setup/`. **To check the published scores today**, run `python3 tools/check_final_camera.py` at the repository root. Neither action requires training portraits.
 
-The [research source archive](https://github.com/sophiayuanproj/FaceRecognition/releases/download/final-camera-2026-12-05/P04-recognition-research-source.zip) preserves the original directory layout, source for the compact fits and registered readout, gallery calibration, physical scoring, dataset-role manifests, scoring thresholds and SHA-256 inventory. Extract it inside a research copy of this repository to restore `outputs/retraining-dec05`, `outputs/nicla-physical-dec05` and the LFW manifests below `work/project-research-v5/`. Install the model-development dependencies separately from the dashboard. The reference experiments used TensorFlow 2.10.1 under Python 3.9; match the previous work/model-training environment to rerun the original experiments.
+The [research source archive](../../evidence/archives.md#final-camera "Source archive availability and published camera records") preserves the original directory layout, source for the compact fits and registered readout, gallery calibration, physical scoring, dataset-role manifests, scoring thresholds and SHA-256 inventory. Extract it inside a research copy of this repository to restore `outputs/retraining-dec05`, `outputs/nicla-physical-dec05` and the LFW manifests below `work/project-research-v5/`. Install the model-development dependencies separately from the dashboard. The reference experiments used TensorFlow 2.10.1 under Python 3.9; match the previous work/model-training environment to rerun the original experiments.
 
 | Data | Role in the project |
 |---|---|

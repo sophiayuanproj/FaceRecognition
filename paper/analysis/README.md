@@ -1,6 +1,6 @@
 # R19 secondary analysis
 
-This directory audits the same ten qualified physical starts and does not change the original inclusion decisions. Obtain `Nicla_R19_Mac_Return_Belkin_10_Pairs_Final.zip` using `tools/fetch_power_evidence.py` from the [project checkout](https://github.com/sophiayuanproj/FaceRecognition), or download it from the [research assets release](https://github.com/sophiayuanproj/FaceRecognition/releases/tag/research-assets-2026-11-22). Its SHA-256 is `66f9d14dd4b75b87d79d974cd28dc17492c5f3625db6edbc3255911e347e2356`.
+This directory audits the same ten qualified physical starts and does not change the original inclusion decisions. Obtain `Nicla_R19_Mac_Return_Belkin_10_Pairs_Final.zip` using `tools/fetch_power_evidence.py` from the [project checkout](https://github.com/sophiayuanproj/FaceRecognition), or download it from the [research assets release](https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/archives.md#historical-research-assets). Its SHA-256 is `66f9d14dd4b75b87d79d974cd28dc17492c5f3625db6edbc3255911e347e2356`.
 
 Python 3.11 or newer is sufficient. From this paper directory, run:
 

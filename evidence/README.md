@@ -1,10 +1,10 @@
 # Reproduce the power study
 
-[Watch the measured clip](https://raw.githubusercontent.com/sophiayuanproj/FaceRecognition/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/power-bodycam-v1.webm) · [Download the raw meter traces and device events](https://github.com/sophiayuanproj/FaceRecognition/releases/download/research-assets-2026-11-22/Nicla_R19_Mac_Return_Belkin_10_Pairs_Final.zip) · [Timing, exclusions, statistics and scoring examples](power-methods.md) · [Rebuild the clip](optical-clip/README.md)
+[Watch the measured clip](https://raw.githubusercontent.com/sophiayuanproj/FaceRecognition/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/power-bodycam-v1.webm) · [Download the raw meter traces and device events](archives.md#r19-raw-meter-archive "Archive availability, checksum, and published measurements") · [Timing, exclusions, statistics and scoring examples](power-methods.md) · [Rebuild the clip](optical-clip/README.md)
 
 [Final on-board recognition results](final-camera/RESULTS.md) and [portable numerical verifier](../tools/check_final_camera.py) cover the newer compact, registered and mirrored modes. This page reproduces the original electrical measurement.
 
-The full accepted and excluded R19 study records are attached to the repository's [research assets release](https://github.com/sophiayuanproj/FaceRecognition/releases/tag/research-assets-2026-11-22). They include raw meter reports and the replay scripts. They are optional for starting the dashboard.
+The full accepted and excluded R19 study records are attached to the repository's [research assets release](archives.md#historical-research-assets). They include raw meter reports and the replay scripts. They are optional for starting the dashboard.
 
 From the repository root, download and verify the evidence.
 

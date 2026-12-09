@@ -2,7 +2,7 @@
 
 P04 final paper source for UCLA ECE M202A / CS M213A, revised December 5, 2026. It accompanies the final web report. The course has not specified a final-paper page limit or mandatory paper template; its final web report and reproducibility package are due December 11. Check the current course announcement for submission details.
 
-For the evidence behind the submitted paper, see the [power replay and scoring guide](../evidence/power-methods.md) and [recognition methods](../evidence/recognition-methods.md). The [outdoor provenance note](../evidence/outdoor/README.md) records the team’s clarification about the unfamiliar portraits.
+For the evidence behind the submitted paper, see the [power replay and scoring guide](https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/power-methods.md) and [recognition methods](https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/recognition-methods.md). The [outdoor provenance note](https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/outdoor/README.md) records the team’s clarification about the unfamiliar portraits.
 
 ## Open in Overleaf
 
@@ -15,7 +15,7 @@ The existing team project is [P04 on Overleaf](https://www.overleaf.com/project/
 - **data/** contains the result tables behind the power, latency and historical training plots. The [final camera records](https://github.com/sophiayuanproj/FaceRecognition/tree/main/evidence/final-camera) contain the newer same-crop recognition and video measurements.
 - **analysis/** contains figure-generation code, the numeric/provenance checker, and the scene-gate trigger and workload-order audit. Its readme gives reproduction commands.
 
-[Public code and setup](https://github.com/sophiayuanproj/FaceRecognition) · [Final camera software and models](https://github.com/sophiayuanproj/FaceRecognition/releases/tag/final-camera-2026-12-05) · [Historical training and raw power evidence](https://github.com/sophiayuanproj/FaceRecognition/releases/tag/research-assets-2026-11-22) · [Dataset provenance](https://github.com/sophiayuanproj/FaceRecognition/blob/main/DATA.md)
+[Public code and setup](https://github.com/sophiayuanproj/FaceRecognition) · [Final camera software and models](https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/archives.md#final-camera) · [Historical training and raw power evidence](https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/archives.md#historical-research-assets) · [Dataset provenance](https://github.com/sophiayuanproj/FaceRecognition/blob/main/DATA.md)
 
 From the repository root, run `python3 tools/check_final_camera.py` to verify the two physical camera profiles and reproduce the standard and mirrored camera outcome tables and the video workloads. The [final training and evaluation guide](https://github.com/sophiayuanproj/FaceRecognition/blob/main/research/final-campaign/README.md) links the source programs and names each dataset's role.
 

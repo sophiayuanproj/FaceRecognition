@@ -11,6 +11,11 @@ from tempfile import TemporaryDirectory
 import urllib.request
 import zipfile
 
+if __package__:
+    from .github_release_assets import find_archive
+else:
+    from github_release_assets import find_archive
+
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "RESEARCH_ASSET_MANIFEST.json"
@@ -95,9 +100,13 @@ def main():
         archive = args.archive
         if archive is None:
             archive = Path(temporary) / metadata["name"]
-            print("Downloading optional historical models from", metadata["url"], flush=True)
-            with urllib.request.urlopen(metadata["url"], timeout=60) as src, archive.open("wb") as dst:
-                shutil.copyfileobj(src, dst, 1024 * 1024)
+            try:
+                url = find_archive(metadata["name"], metadata["bytes"], metadata["sha256"])
+                print("Downloading optional historical models from", url, flush=True)
+                with urllib.request.urlopen(url, timeout=60) as src, archive.open("wb") as dst:
+                    shutil.copyfileobj(src, dst, 1024 * 1024)
+            except OSError as error:
+                raise SystemExit(f"{error}\nUse --archive PATH if you have the original ZIP.") from None
         rows = verify_archive(archive, metadata)
         restored = 0 if args.check else restore(archive, rows)
         print(json.dumps({"status": "verified", "files_checked": len(rows),
