@@ -1,0 +1,690 @@
+{
+  "protocol_sha256": "e5cc13cc0285031b8e272fe28b6cfd11f491a2b648426f26c1bd89f29c14b31b",
+  "paired": {
+    "compact_false_only": 10,
+    "registered_false_only": 4,
+    "both_false": 0,
+    "neither_false": 1986
+  },
+  "results": {
+    "print-balanced09": {
+      "total": {
+        "tested": 2000,
+        "quality_eligible": 2000,
+        "false_known": 10,
+        "rate": 0.005,
+        "wilson_95": [
+          0.0027181808584985597,
+          0.009179695949941846
+        ]
+      },
+      "by_camera": {
+        "10.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "11.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "13.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "14.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "16.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "17.jpg": {
+          "tested": 3,
+          "quality_eligible": 3,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "2.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "20.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "21.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "24.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "30.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "32.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "6.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "7.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "cam1": {
+          "tested": 814,
+          "quality_eligible": 814,
+          "false_known": 1,
+          "rate": 0.0012285012285012285,
+          "wilson_95": [
+            0.00021689355906211573,
+            0.006925638477791769
+          ]
+        },
+        "cam14": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "cam2": {
+          "tested": 829,
+          "quality_eligible": 829,
+          "false_known": 6,
+          "rate": 0.007237635705669481,
+          "wilson_95": [
+            0.00332117188729914,
+            0.015699805818500563
+          ]
+        },
+        "cam3": {
+          "tested": 243,
+          "quality_eligible": 243,
+          "false_known": 2,
+          "rate": 0.00823045267489712,
+          "wilson_95": [
+            0.0022599964093296607,
+            0.02950719074860303
+          ]
+        },
+        "cam4": {
+          "tested": 82,
+          "quality_eligible": 82,
+          "false_known": 1,
+          "rate": 0.012195121951219513,
+          "wilson_95": [
+            0.002155992081812344,
+            0.0658933968841392
+          ]
+        },
+        "cam5": {
+          "tested": 7,
+          "quality_eligible": 7,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            5.551115123125783e-17,
+            0.35433043506668743
+          ]
+        },
+        "cam6": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "cam9": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        }
+      },
+      "by_seed": {
+        "20261201": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 1,
+          "rate": 0.005,
+          "wilson_95": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "20261202": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261203": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 2,
+          "rate": 0.01,
+          "wilson_95": [
+            0.0027466581335444384,
+            0.0357217617161768
+          ]
+        },
+        "20261204": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 1,
+          "rate": 0.005,
+          "wilson_95": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "20261205": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261206": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261207": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 1,
+          "rate": 0.005,
+          "wilson_95": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "20261208": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 2,
+          "rate": 0.01,
+          "wilson_95": [
+            0.0027466581335444384,
+            0.0357217617161768
+          ]
+        },
+        "20261209": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 1,
+          "rate": 0.005,
+          "wilson_95": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "20261210": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 2,
+          "rate": 0.01,
+          "wilson_95": [
+            0.0027466581335444384,
+            0.0357217617161768
+          ]
+        }
+      },
+      "false_by_name": {
+        "K01": 7,
+        "K04": 3
+      }
+    },
+    "registered-staged-print": {
+      "total": {
+        "tested": 2000,
+        "quality_eligible": 2000,
+        "false_known": 4,
+        "rate": 0.002,
+        "wilson_95": [
+          0.0007780273070510575,
+          0.005131351785076866
+        ]
+      },
+      "by_camera": {
+        "10.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "11.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "13.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "14.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "16.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "17.jpg": {
+          "tested": 3,
+          "quality_eligible": 3,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "2.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "20.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "21.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "24.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "30.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "32.jpg": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "6.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "7.jpg": {
+          "tested": 2,
+          "quality_eligible": 2,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.6576197724933469
+          ]
+        },
+        "cam1": {
+          "tested": 814,
+          "quality_eligible": 814,
+          "false_known": 2,
+          "rate": 0.002457002457002457,
+          "wilson_95": [
+            0.0006740574888880581,
+            0.008913936291717418
+          ]
+        },
+        "cam14": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "cam2": {
+          "tested": 829,
+          "quality_eligible": 829,
+          "false_known": 1,
+          "rate": 0.0012062726176115801,
+          "wilson_95": [
+            0.00021296848247198382,
+            0.006800922047144116
+          ]
+        },
+        "cam3": {
+          "tested": 243,
+          "quality_eligible": 243,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.015562453888609386
+          ]
+        },
+        "cam4": {
+          "tested": 82,
+          "quality_eligible": 82,
+          "false_known": 1,
+          "rate": 0.012195121951219513,
+          "wilson_95": [
+            0.002155992081812344,
+            0.0658933968841392
+          ]
+        },
+        "cam5": {
+          "tested": 7,
+          "quality_eligible": 7,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            5.551115123125783e-17,
+            0.35433043506668743
+          ]
+        },
+        "cam6": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        },
+        "cam9": {
+          "tested": 1,
+          "quality_eligible": 1,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.7934506856227626
+          ]
+        }
+      },
+      "by_seed": {
+        "20261201": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 2,
+          "rate": 0.01,
+          "wilson_95": [
+            0.0027466581335444384,
+            0.0357217617161768
+          ]
+        },
+        "20261202": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261203": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261204": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 1,
+          "rate": 0.005,
+          "wilson_95": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "20261205": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261206": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 1,
+          "rate": 0.005,
+          "wilson_95": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "20261207": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261208": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261209": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        },
+        "20261210": {
+          "tested": 200,
+          "quality_eligible": 200,
+          "false_known": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            1.734723475976807e-18,
+            0.018845326377266575
+          ]
+        }
+      },
+      "false_by_name": {
+        "K01": 4
+      }
+    }
+  }
+}

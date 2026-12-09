@@ -1,0 +1,843 @@
+{
+  "unit": "One randomized playback per policy per seed. Physical USB remained attached. Zero new electrical measurements.",
+  "completed_seeds": [
+    4051,
+    4052,
+    4053,
+    4054,
+    4055,
+    4056,
+    4057,
+    4058,
+    4059,
+    4060
+  ],
+  "source_video_sha256": "23c85e1af1e8554002e5ad3ecd9136f16e13ed97eb767996222361e8a2a926bf",
+  "aggregate": {
+    "capture-only": {
+      "observations": 840,
+      "detector_calls": 0,
+      "identity_runs": 0,
+      "quiet_skips": 0,
+      "identity_errors": 0,
+      "matched_positive_episodes": 0,
+      "matched_id_episodes": 0,
+      "positive_episodes": 40,
+      "optional_telemetry_encode_errors": 0,
+      "median_frame_cycle_ms": 63.0
+    },
+    "detector-only": {
+      "observations": 567,
+      "detector_calls": 567,
+      "identity_runs": 0,
+      "quiet_skips": 0,
+      "identity_errors": 0,
+      "matched_positive_episodes": 30,
+      "matched_id_episodes": 0,
+      "positive_episodes": 40,
+      "optional_telemetry_encode_errors": 255,
+      "median_frame_cycle_ms": 200
+    },
+    "fixed-small": {
+      "observations": 530,
+      "detector_calls": 530,
+      "identity_runs": 194,
+      "quiet_skips": 0,
+      "identity_errors": 0,
+      "matched_positive_episodes": 30,
+      "matched_id_episodes": 30,
+      "positive_episodes": 40,
+      "optional_telemetry_encode_errors": 226,
+      "median_frame_cycle_ms": 246.0
+    },
+    "scene-gated-small": {
+      "observations": 741,
+      "detector_calls": 154,
+      "identity_runs": 69,
+      "quiet_skips": 587,
+      "identity_errors": 0,
+      "matched_positive_episodes": 25,
+      "matched_id_episodes": 25,
+      "positive_episodes": 40,
+      "optional_telemetry_encode_errors": 105,
+      "median_frame_cycle_ms": 63
+    }
+  },
+  "blocks": {
+    "4051": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "bd1c557b0d9243c5df83763335e5bc7e12bb66107897e0ef6baf6e5fee73346c"
+      },
+      "detector-only": {
+        "observations": 56,
+        "detector_calls": 56,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 21,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "8964d255d06f3de5879371cdd3f5a5f1482e6ffa1ce9c7552891ca2a02ed6aa7"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 17,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 43,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "0888e6fa5d6f9efea926e1e98534c3305a38cd2c1dc9f59e33399bbd8bba7763"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 15,
+        "identity_runs": 7,
+        "quiet_skips": 59,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 8,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "0cf27cec9fa2866b1b60d741d30e37e61e6d97d57b0534d62f7a5d1f69200811"
+      }
+    },
+    "4052": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "89fda04d4fd206ed01ac7a4e9b74312098bd4054dc30c1cc80db3d61b796973a"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "44580666e8cd63029c9d442838699fc897d687dab40ce8eb4d65690e95aabe31"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 20,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 20,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "9df1f13ec3a632e0e656814ec61fb84c2ef89330bc6bc8b059f4d16fc21ab1d3"
+      },
+      "scene-gated-small": {
+        "observations": 75,
+        "detector_calls": 15,
+        "identity_runs": 6,
+        "quiet_skips": 60,
+        "identity_errors": 0,
+        "matched_positive_episodes": 2,
+        "matched_id_episodes": 2,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 15,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "6dee375c4bd3968c2f555f4d41d54c3738b1c29ab0e10247b8aee284209f829d"
+      }
+    },
+    "4053": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "9ed9ba783eb80e2c9e25e86056b65b67f3cae1b3901517f4da676a7ba671cd42"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 31,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "5850f73ffac2890c4ca47ba9d0d72c08617a8976a6caec233ed56928a339e76d"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 21,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 37,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "a85f0785cde34fc093fb643c128fd62fdc4771dcbfc35c7743d2a0248cd429b6"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 15,
+        "identity_runs": 8,
+        "quiet_skips": 59,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 15,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "447775a427c89497ed51e0f765ed9819b57dae4f0fe64f030250d7f81f516600"
+      }
+    },
+    "4054": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "5a179c7f337e747c28a3f5f50de7473e9c4209fec0795be898b44ba4c9f4b45a"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 7,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "2fc67bf7dc0d841e658ff5762a482ae869e29f672f4ededdba14a30308c0666c"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 22,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 26,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "72d06bdf80e6a8872732a81f1d7f9ed76b58afe65e6f21873a01a70b157a3c94"
+      },
+      "scene-gated-small": {
+        "observations": 73,
+        "detector_calls": 16,
+        "identity_runs": 8,
+        "quiet_skips": 57,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 9,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "a785daf7f23757b4fd17eba912a55258ed57c65b8f575153ae629f0ba27f5496"
+      }
+    },
+    "4055": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "9dfe6632b3b1ba04a37fe489da9854db15f73751c116b7dded3cdea0f7b4690c"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 57,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "735fb5be43b100fa654e6c36145212e702d1610da2d54291a8e9fff1db6b3641"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 19,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 10,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "40239c0d81c7bb110e10ed835b889a7ccf98b413fa1e35d8e7670d8a4150a78e"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 16,
+        "identity_runs": 8,
+        "quiet_skips": 58,
+        "identity_errors": 0,
+        "matched_positive_episodes": 2,
+        "matched_id_episodes": 2,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 14,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "fe92cc76e8592a3b675e874efceaea1d6934d69a866a2aa357bc18a8421ceaf3"
+      }
+    },
+    "4056": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "a87d59129d1e0d525c81ecdcbfc8f3c384b200f31f8360ae6aa06e60c0dbfdc8"
+      },
+      "detector-only": {
+        "observations": 56,
+        "detector_calls": 56,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 30,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "d893833735b87772586a02db1ab333e177a61a9713848c7b8adeac73a7fb03c2"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 19,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 35,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "d8e50a3ea90e70b6e44c7fd0d16b58f65a8d9547b4630833ef3569104e741ed9"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 15,
+        "identity_runs": 6,
+        "quiet_skips": 59,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 1,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "73a497a25ff0771b6541f43396bdf9900c0cff537542a775542240de9df55576"
+      }
+    },
+    "4057": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "00de8211f73280f379b37c4f1e199fde04ed89fa41d204161f491065dff8e9d7"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 57,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "fe4bee17769f950881581d33b31f587a35b8b39c984cf091bb4ae5efbc1cbe51"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 18,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 24,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "f4c6868ffaba8ada06a10304ce736f08bea5eb0d7b2743bd010b8e403e9a3912"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 16,
+        "identity_runs": 9,
+        "quiet_skips": 58,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 16,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "93ff188efe97f782810de6de878a53b0d1589a1bfb4e1901e4407f729ec9e55c"
+      }
+    },
+    "4058": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "008bd5a19908f25b139edefe60def9fd2023befeb60701c96be4990d3fc059c7"
+      },
+      "detector-only": {
+        "observations": 56,
+        "detector_calls": 56,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 17,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "23ec6f117e2b65121dd5873effa6fd59379e13047170b6b7055aafcb19779eb2"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 20,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 26,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "3c2df2a2be04553475569b3536888b483e9f599a1f5835c6b6749cd12c267e21"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 16,
+        "identity_runs": 7,
+        "quiet_skips": 58,
+        "identity_errors": 0,
+        "matched_positive_episodes": 2,
+        "matched_id_episodes": 2,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 16,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "18890b11be2413c11295d5209aeded3b37d56c6f63ca07d00716370c6dc8a817"
+      }
+    },
+    "4059": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "11b51da93a25082108c8dbd964d2a0ed099116074d3e7abf094c5aff373e4f81"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 18,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "9e70fb9bdd363f8c0ceb3a962b626ad65d5c8d62ae07e764d5ccca56e500e29c"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 20,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 5,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "cc61ee2e504632dbfbfabd17958280e14d09c41bef847ccd7b4f8494bc9faa79"
+      },
+      "scene-gated-small": {
+        "observations": 74,
+        "detector_calls": 15,
+        "identity_runs": 5,
+        "quiet_skips": 59,
+        "identity_errors": 0,
+        "matched_positive_episodes": 2,
+        "matched_id_episodes": 2,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "e983fb60a60823f36cdab5c9103aba028e28793923cc894c80f36b106e4fbfae"
+      }
+    },
+    "4060": {
+      "capture-only": {
+        "observations": 84,
+        "detector_calls": 0,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 0,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "3e8bde36c54f9832deab56d874f7fa60b82b56e4099e57d8b7ae19ea59694fbd"
+      },
+      "detector-only": {
+        "observations": 57,
+        "detector_calls": 57,
+        "identity_runs": 0,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 0,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 17,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "f8a91437ddd4ba85e721b6968f403c5bba8745fe85d501c71afc5f2587153071"
+      },
+      "fixed-small": {
+        "observations": 53,
+        "detector_calls": 53,
+        "identity_runs": 18,
+        "quiet_skips": 0,
+        "identity_errors": 0,
+        "matched_positive_episodes": 3,
+        "matched_id_episodes": 3,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 0,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "ba1f162c69c1c95c16a35afe13d38cd77a46893f873f27ec5427254ffdf4c20e"
+      },
+      "scene-gated-small": {
+        "observations": 75,
+        "detector_calls": 15,
+        "identity_runs": 5,
+        "quiet_skips": 60,
+        "identity_errors": 0,
+        "matched_positive_episodes": 2,
+        "matched_id_episodes": 2,
+        "positive_episodes": 4,
+        "optional_telemetry_encode_errors": 11,
+        "firmware_and_config": [
+          [
+            "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+            "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae"
+          ]
+        ],
+        "result_sha256": "b341b9d01b39722eec4235702d6f3936387cf1d37196824fc1234c520c2aa956"
+      }
+    }
+  },
+  "unqualified_attempts": [
+    {
+      "seed": 4059,
+      "attempt": 1,
+      "reason": "AssertionError "
+    },
+    {
+      "seed": 4059,
+      "attempt": 2,
+      "reason": "runner exit 1"
+    },
+    {
+      "seed": 4059,
+      "attempt": 3,
+      "reason": "runner exit 1"
+    },
+    {
+      "seed": 4060,
+      "attempt": 1,
+      "reason": "AssertionError "
+    },
+    {
+      "seed": 4060,
+      "attempt": 2,
+      "reason": "runner exit 1"
+    },
+    {
+      "seed": 4060,
+      "attempt": 3,
+      "reason": "AssertionError "
+    }
+  ],
+  "firmware_sha256": "2a6cac88bd37afe96d30fa2bf2661821e585e0896fc23e2b08269f12c2afb68b",
+  "config_sha256": "a1ac495ff1ca936f3375ad9f938a550a4895b5300178abfc2bba2dc435c584ae",
+  "recovery_method": "A fresh boot of the identical installed release before each additional complete block. Firmware and configuration hashes, checkerboard alignment, video source and four-arm order rechecked."
+}

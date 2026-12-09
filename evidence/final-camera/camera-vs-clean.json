@@ -1,0 +1,52 @@
+{
+  "method": "Same source-photo checksum, board, model, gallery and cutoff. The clean arm uses a host-produced grayscale crop, and the optical arm reacquires the photograph from the screen. The compact optical arm uses the identical recorded camera crop on the same board. Enrolled events are correct identifications, outsider events are false acceptances. This measures the combined acquisition and crop difference.",
+  "profiles": {
+    "compact": {
+      "same_photographs": 400,
+      "tallies": {
+        "enrolled_correct": {
+          "clean_only": 42,
+          "both": 36,
+          "neither": 19,
+          "camera_only": 3
+        },
+        "outsider_false_accept": {
+          "clean_only": 22,
+          "neither": 262,
+          "camera_only": 8,
+          "both": 8
+        }
+      },
+      "clean_correct_camera_miss_by_status": {
+        "NO_FACE": 10,
+        "OTHER": 21,
+        "UNCERTAIN": 6,
+        "KNOWN_IDENTITY": 5
+      },
+      "source_sha256": "f98d85ee883299d8e0c47f857b3616b6ac92df3bfb145e13baa0857a7468b73b"
+    },
+    "registered": {
+      "same_photographs": 400,
+      "tallies": {
+        "enrolled_correct": {
+          "clean_only": 29,
+          "both": 69,
+          "camera_only": 1,
+          "neither": 1
+        },
+        "outsider_false_accept": {
+          "neither": 291,
+          "clean_only": 5,
+          "camera_only": 3,
+          "both": 1
+        }
+      },
+      "clean_correct_camera_miss_by_status": {
+        "NO_FACE": 14,
+        "OTHER": 13,
+        "UNCERTAIN": 2
+      },
+      "source_sha256": "710c3926f001d58a2cad5953997d08256ca292df09c0f412aa252dda41fab7b2"
+    }
+  }
+}

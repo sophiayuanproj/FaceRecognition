@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "boot_id": "boot-0000034c-000ce1e4-224b1e4f",
+  "viewport": [
+    692,
+    771
+  ],
+  "projection_sha256": "a777312cb7622a20c9c5910821edea6fe711229ddda2ccf33313bc64f1785169",
+  "reference_projection_sha256": "4e343c7abacb005fdb2f74cc208941ac8a259a366b522f764ff8cd0deb6f7049",
+  "maximum_allowed_corner_shift_px": 3.0,
+  "corner_shift_px": {
+    "reference": [
+      2.5899762629569216,
+      1.405682324220228,
+      2.5084785679318746,
+      0.7760992527344377
+    ],
+    "before": [
+      0.17172745799939587,
+      0.29986098272163164,
+      0.39024617456478417,
+      0.17651235247015093
+    ]
+  },
+  "reason": null
+}

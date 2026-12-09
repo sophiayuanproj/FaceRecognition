@@ -1,0 +1,32 @@
+axis,group,n,known,correct,out_of_roster,false_accept,single_face_crop_scored,wrong_enrolled,no_face,multiple_faces,classified_as_other,optically_confirmed,identity_ms_median
+ChokePoint,unfamiliar,120,0,0,120,0,24,0,96,0,24,113,3145.05
+Enrolled people,Colin Powell,20,20,15,0,0,17,0,3,0,2,20,3152.07
+Enrolled people,Donald Rumsfeld,20,20,13,0,0,18,0,2,0,5,20,3150.06
+Enrolled people,George W. Bush,20,20,13,0,0,16,0,4,0,2,20,3149.94
+Enrolled people,Gerhard Schröder,20,20,15,0,0,17,0,3,0,2,20,3150.2
+Enrolled people,Tony Blair,20,20,14,0,0,18,0,2,0,3,20,3151.38
+LFW,known,100,100,70,0,0,86,0,14,0,14,100,3150.63
+LFW,unfamiliar,300,0,0,300,4,249,0,50,1,244,300,3150.76
+LFW known by brightness,100% display,49,49,39,0,0,42,0,7,0,2,49,3151.02
+LFW known by brightness,55% display,51,51,31,0,0,44,0,7,0,12,51,3149.84
+LFW known by condition,dim_large,17,17,11,0,0,17,0,0,0,6,17,3149.77
+LFW known by condition,dim_medium,17,17,11,0,0,17,0,0,0,5,17,3152.91
+LFW known by condition,dim_small,17,17,9,0,0,10,0,7,0,1,17,3146.79
+LFW known by condition,large,16,16,15,0,0,15,0,1,0,0,16,3151.26
+LFW known by condition,medium,16,16,11,0,0,13,0,3,0,1,16,3155.87
+LFW known by condition,small,17,17,13,0,0,14,0,3,0,1,17,3149.74
+LFW known by size,large,33,33,26,0,0,32,0,1,0,6,33,3150.28
+LFW known by size,medium,33,33,22,0,0,30,0,3,0,6,33,3153.81
+LFW known by size,small,34,34,22,0,0,24,0,10,0,2,34,3148.17
+LFW unfamiliar by brightness,100% display,150,0,0,150,3,134,0,15,1,131,150,3151.04
+LFW unfamiliar by brightness,55% display,150,0,0,150,1,115,0,35,0,113,150,3150.74
+LFW unfamiliar by condition,dim_large,50,0,0,50,1,49,0,1,0,47,50,3150.35
+LFW unfamiliar by condition,dim_medium,50,0,0,50,0,42,0,8,0,42,50,3151.91
+LFW unfamiliar by condition,dim_small,50,0,0,50,0,24,0,26,0,24,50,3146.94
+LFW unfamiliar by condition,large,50,0,0,50,1,48,0,2,0,47,50,3150.89
+LFW unfamiliar by condition,medium,50,0,0,50,1,45,0,4,1,44,50,3153.8
+LFW unfamiliar by condition,small,50,0,0,50,1,41,0,9,0,40,50,3148.82
+LFW unfamiliar by size,large,100,0,0,100,2,97,0,3,0,94,100,3150.46
+LFW unfamiliar by size,medium,100,0,0,100,1,87,0,12,1,86,100,3153.07
+LFW unfamiliar by size,small,100,0,0,100,1,65,0,35,0,64,100,3148.45
+PASS,no_face_control,20,0,0,20,0,1,0,19,0,1,20,3155.75

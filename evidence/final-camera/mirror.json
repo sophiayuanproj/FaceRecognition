@@ -1,0 +1,110 @@
+{
+  "scope": "A horizontal mirror before normalization. The MCU receives only signed pixels and their digest, runs the same 18 stages and makes its own gallery decision. All original optical acquisition skips count.",
+  "planned": 790,
+  "scored": 558,
+  "median_model_ms": 3113.1735,
+  "stream_sha256": "9c322ca7a91c9cecaced3b216d63aac04ebc4df8e5f279cb9aa8d0252cd33360",
+  "input_manifest_sha256": "9aaf6cdec82cbdfac1427b045c5fd668c5bc7fba435b3aa493f55a2ee89c282e",
+  "thresholds": {
+    "standard": 0.636565089225769,
+    "alternate": 0.5754361152648926
+  },
+  "counts": {
+    "new/LFW/stock": {
+      "n": 250,
+      "known": 50,
+      "correct": 30,
+      "wrong": 0,
+      "outside": 200,
+      "false_name": 8
+    },
+    "new/LFW/mirror": {
+      "n": 250,
+      "known": 50,
+      "correct": 30,
+      "wrong": 0,
+      "outside": 200,
+      "false_name": 2
+    },
+    "new/LFW/mirror_lower_cutoff": {
+      "n": 250,
+      "known": 50,
+      "correct": 31,
+      "wrong": 1,
+      "outside": 200,
+      "false_name": 7
+    },
+    "primary/LFW/stock": {
+      "n": 400,
+      "known": 100,
+      "correct": 70,
+      "wrong": 0,
+      "outside": 300,
+      "false_name": 4
+    },
+    "primary/LFW/mirror": {
+      "n": 400,
+      "known": 100,
+      "correct": 72,
+      "wrong": 0,
+      "outside": 300,
+      "false_name": 2
+    },
+    "primary/LFW/mirror_lower_cutoff": {
+      "n": 400,
+      "known": 100,
+      "correct": 74,
+      "wrong": 0,
+      "outside": 300,
+      "false_name": 7
+    },
+    "primary/ChokePoint/stock": {
+      "n": 120,
+      "known": 0,
+      "correct": 0,
+      "wrong": 0,
+      "outside": 120,
+      "false_name": 0
+    },
+    "primary/ChokePoint/mirror": {
+      "n": 120,
+      "known": 0,
+      "correct": 0,
+      "wrong": 0,
+      "outside": 120,
+      "false_name": 0
+    },
+    "primary/ChokePoint/mirror_lower_cutoff": {
+      "n": 120,
+      "known": 0,
+      "correct": 0,
+      "wrong": 0,
+      "outside": 120,
+      "false_name": 0
+    },
+    "primary/PASS/stock": {
+      "n": 20,
+      "known": 0,
+      "correct": 0,
+      "wrong": 0,
+      "outside": 20,
+      "false_name": 0
+    },
+    "primary/PASS/mirror": {
+      "n": 20,
+      "known": 0,
+      "correct": 0,
+      "wrong": 0,
+      "outside": 20,
+      "false_name": 0
+    },
+    "primary/PASS/mirror_lower_cutoff": {
+      "n": 20,
+      "known": 0,
+      "correct": 0,
+      "wrong": 0,
+      "outside": 20,
+      "false_name": 0
+    }
+  }
+}

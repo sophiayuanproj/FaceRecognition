@@ -1,0 +1,57 @@
+{
+  "paired_model_counters": {
+    "compact": {
+      "enrolled": 100,
+      "correct": 39,
+      "wrong": 7,
+      "LFW_outside": 300,
+      "LFW_false": 16,
+      "ChokePoint_outside": 120,
+      "ChokePoint_false": 0,
+      "PASS_outside": 20,
+      "PASS_false": 0
+    },
+    "adaptive": {
+      "enrolled": 100,
+      "correct": 58,
+      "wrong": 1,
+      "LFW_outside": 300,
+      "LFW_false": 3,
+      "ChokePoint_outside": 120,
+      "ChokePoint_false": 0,
+      "PASS_outside": 20,
+      "PASS_false": 0
+    },
+    "registered": {
+      "enrolled": 100,
+      "correct": 70,
+      "wrong": 0,
+      "LFW_outside": 300,
+      "LFW_false": 4,
+      "ChokePoint_outside": 120,
+      "ChokePoint_false": 0,
+      "PASS_outside": 20,
+      "PASS_false": 0
+    }
+  },
+  "primary_camera_exposures": 540,
+  "extra_camera_exposures": 250,
+  "new_stranger_subjects": 200,
+  "physical_source_confirmations": {
+    "LFW": 400,
+    "ChokePoint": 113,
+    "PASS": 20
+  },
+  "video_policy_blocks": 10,
+  "mirror_reconciled_presentations": 790,
+  "mirror_eligible_crops": 558,
+  "mirror_live_checks": 20,
+  "operator_frames": 3,
+  "new_outsiders_orientation_pairing": {
+    "neither_named": 192,
+    "only_standard_named": 6,
+    "both_named": 2
+  },
+  "new_outsiders_exact_paired_two_sided_p": 0.03125,
+  "all_aggregate_checks_passed": true
+}

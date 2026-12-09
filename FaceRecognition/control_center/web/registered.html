@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Registered ID · Nicla Vision</title>
+  <link rel="stylesheet" href="/registered.css">
+  <script defer src="/registered.js"></script>
+</head>
+<body>
+  <main>
+    <header><a href="/" id="back">← Body camera</a><span>Nicla Vision</span></header>
+    <div class="heading"><div><h1>Registered ID</h1><p>Capture a face and compare it with the five enrolled portraits on the board.</p></div>
+      <div class="mode-actions"><label for="profile">Identity mode</label><select id="profile"><option value="registered">Registered ID</option><option value="mirrored">Mirrored ID</option><option value="adaptive">Adaptive ID</option></select><button id="toggle" type="button">Start camera</button></div></div>
+    <p id="message" role="status" aria-live="polite">Connect the Nicla by USB to begin.</p>
+    <div class="workspace">
+      <section class="card">
+        <div class="card-title"><h2>Camera</h2><span id="sequence">Awaiting capture</span></div>
+        <div class="frame"><img id="frame" alt="Grayscale image from the Nicla camera" hidden><svg id="overlay" viewBox="0 0 240 240" aria-hidden="true"><rect id="roi" hidden/></svg><span id="placeholder">Camera off</span></div>
+        <p id="frameFoot">The outline marks the crop used for identification.</p>
+      </section>
+      <section class="card decision">
+        <div class="card-title"><h2>On-board decision</h2></div>
+        <div class="identity"><div class="crop"><img id="crop" alt="Exact input crop before signed quantization" hidden><span id="cropEmpty">No crop</span></div>
+          <div><strong id="name">Awaiting a face</strong><p id="detail">Ready for a capture</p></div></div>
+        <dl>
+          <div><dt>Faces detected</dt><dd id="count">—</dd></div>
+          <div><dt>Face detection</dt><dd id="detect">—</dd></div>
+          <div><dt>Identification</dt><dd id="identify">—</dd></div>
+          <div><dt>Camera and USB round trip</dt><dd id="duration">—</dd></div>
+          <div><dt>Similarity score</dt><dd id="score">—</dd></div>
+        </dl>
+        <details><summary>Frame verification</summary><p id="evidence">Frame and model checksums appear after capture.</p></details>
+      </section>
+    </div>
+    <p class="foot">Registered ID uses the larger model on each usable crop. Mirrored ID flips the crop before the same model. Adaptive ID starts with the compact model and checks borderline scores with the larger model. Stop the camera to return to the regular body-camera program.</p>
+  </main>
+</body>
+</html>

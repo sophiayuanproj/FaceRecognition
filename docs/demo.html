@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142638">
+  <title>Recorded Nicla decisions · P04</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    .recordings { padding-block: clamp(2rem, 5vw, 4rem); max-width: 76rem; }
+    .recordings h1 { font-size: clamp(2.4rem, 5vw, 3.75rem); }
+    .recordings .intro { max-width: 49rem; }
+    .traces { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-block: 2.2rem; }
+    .trace { border-top: 4px solid var(--teal); background: var(--wash); padding: 1.4rem; }
+    .trace:nth-child(2) { border-color: var(--blue); }
+    .trace:nth-child(3) { border-color: #966307; }
+    .trace h2 { font-size: 1.5rem; margin: .3rem 0 1.1rem; }
+    .trace dt { color: var(--muted); font-size: .88rem; margin-top: .9rem; }
+    .trace dd { margin: .2rem 0; font-weight: 600; }
+    .trace code { font-size: .88em; overflow-wrap: anywhere; }
+    .recordings details { margin-top: 1.8rem; }
+    .recordings summary { cursor: pointer; font-weight: 650; }
+    @media (max-width: 760px) { .traces { grid-template-columns: 1fr; } }
+    @media print { .site-header, .skip-link { display: none; } .trace { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-row">
+    <a class="brand" href="index.html"><span class="brand-mark">P04</span> Wearable face sensing</a>
+    <nav class="nav" aria-label="Main navigation"><a href="report.html">Full report</a><a href="https://github.com/sophiayuanproj/FaceRecognition">Code and data</a></nav>
+  </div></header>
+  <main class="container recordings" id="main">
+    <p class="eyebrow">Recorded board output · Arduino Nicla Vision</p>
+    <h1><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L5-L10" title="Physical dashboard capture 1, accepted as K01">One name</a>, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L69-L77" title="Optical capture 151 returned OTHER after recognition">one rejection</a>, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L25-L33" title="Optical capture 30 returned NO_FACE and skipped identity">one missed face</a></h1>
+    <p class="intro">In each example, the camera saw a portrait on a screen. The detector decided whether to pass a face crop to the recognizer. These saved decisions let you follow the same steps if the live board is unavailable. Select an underlined reading to open its board record.</p>
+    <div class="traces">
+      <section class="trace">
+        <h2>Enrolled portrait</h2>
+        <dl><dt>Target</dt><dd>George W. Bush</dd>
+        <dt>Detector</dt><dd><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L9" title="Detector face_count on this exact sensor frame">1 face</a> · <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L18-L23" title="Width and height from crop_xywh (last two numbers)">98 × 98 px</a> crop</dd>
+        <dt>Recognizer</dt><dd><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L11-L15" title="Identity inference on this frame: 3,145.96 ms">3.146 s</a> · <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L16-L17" title="Recorded score 0.821676 and its decision reason">score 0.822</a></dd>
+        <dt>Board decision</dt><dd><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L5-L9" title="Identity and name returned for the linked frame">George W. Bush (K01)</a></dd></dl>
+        <p class="small"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L2-L6" title="Scope and first frame in the consecutive dashboard run">First of three consecutive captures</a> through the dashboard’s Mirrored ID control. <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L3-L95" title="Each of the three capture records contains assigned K01">All three returned K01</a>. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json">Dashboard capture record</a>.</p>
+      </section>
+      <section class="trace">
+        <h2>Unfamiliar portrait</h2>
+        <dl><dt>Target</dt><dd>Outside the <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/FaceRecognition/control_center/registered_protocol.py#L16-L22" title="All five enrolled ID/name pairs">five-person roster</a></dd>
+        <dt>Detector</dt><dd>Passed a face crop</dd>
+        <dt>Recognizer</dt><dd>Ran on the mirrored crop</dd>
+        <dt>Board decision</dt><dd><code>OTHER</code> · no name assigned</dd></dl>
+        <p class="small">Recorded in a separate optical repeat, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L69-L79" title="Exact optical record: unknown subject, marker confirmed, identity ran, returned OTHER">trial 151</a>. The source marker confirmed the intended portrait. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json">Optical repeat records</a>.</p>
+      </section>
+      <section class="trace">
+        <h2>Face missed</h2>
+        <dl><dt>Target</dt><dd>Outside the <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/FaceRecognition/control_center/registered_protocol.py#L16-L22" title="All five enrolled ID/name pairs">five-person roster</a></dd>
+        <dt>Detector</dt><dd>Returned no face</dd>
+        <dt>Recognizer</dt><dd>Skipped this frame</dd>
+        <dt>Board decision</dt><dd><code>NO_FACE</code></dd></dl>
+        <p class="small"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L25-L35" title="Exact optical record: unknown subject, marker confirmed, detector returned NO_FACE">Trial 30</a> in the same optical repeat. Since the detector supplied no crop, this frame could never produce a name. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json">Optical repeat records</a>.</p>
+      </section>
+    </div>
+    <p class="intro">These examples come from saved Mirrored ID checks. In class, the compact application used fixed processing, so an unchanged scene could receive another face check. The third explains why an absent name alone cannot tell us whether the recognizer rejected a face. The <a href="report.html">full report</a> measures performance across all scheduled presentations.</p>
+    <details><summary>Inspect the original board records</summary>
+      <p>Open the <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json">dashboard capture records</a> for <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/dashboard-mirrored-smoke.json#L3-L33" title="First dashboard result, frame ID, timings, crop and score">capture 1</a>, or the <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json">optical repeat records</a> for <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L69-L79" title="Unknown rejection in the optical repeat">trial 151</a> and <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L25-L35" title="Missed face in the optical repeat">trial 30</a>. Both files are in <code>evidence/final-camera/</code> in a local checkout.</p>
+    </details>
+  </main>
+</body>
+</html>

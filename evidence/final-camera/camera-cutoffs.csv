@@ -1,0 +1,7 @@
+pre-existing rule,cutoff,operating,correct enrolled /100,wrong enrolled /100,false portrait names /300,false doorway names /120,false empty names /20
+majority_known_calibration,0.8493090867996216,False,11,0,0,0,0
+calibrated_1pct,0.636565089225769,False,70,0,4,0,0
+candidate,0.636565089225769,True,70,0,4,0,0
+balanced_calibration,0.5754361152648926,False,76,0,7,0,0
+calibrated_5pct,0.4962533116340637,False,76,0,12,1,0
+calibrated_10pct,0.44308996200561523,False,78,1,19,2,0

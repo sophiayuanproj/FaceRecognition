@@ -1,0 +1,11 @@
+accepted_start,before_max_corner_shift_px,after_max_corner_shift_px,fixed_small_linked_preview_fraction,scene_gated_small_linked_preview_fraction,before_geometry_source,after_geometry_source,trial_qualification_source
+R19-B01-A08,1.304217501351884,2.0338230818228817,1.0,1.0,resume/primary-R19-B01-A08/geometry-before.json,resume/primary-R19-B01-A08/geometry-after.json,resume/primary-R19-B01-A08/trial-qualification.json
+R19-B02-A02,1.4354403331603802,1.5812158927241247,1.0,1.0,resume/primary-R19-B02-A02/geometry-before.json,resume/primary-R19-B02-A02/geometry-after.json,resume/primary-R19-B02-A02/trial-qualification.json
+R19-B03-A06,0.8886942967789406,1.6501968599839765,1.0,1.0,resume/primary-R19-B03-A06/geometry-before.json,resume/primary-R19-B03-A06/geometry-after.json,resume/primary-R19-B03-A06/trial-qualification.json
+R19-B04-A01,1.066379536473315,1.5595417567063123,1.0,1.0,resume/primary-R19-B04-A01/geometry-before.json,resume/primary-R19-B04-A01/geometry-after.json,resume/primary-R19-B04-A01/trial-qualification.json
+R19-B05-A10,1.2156839536013577,1.4140468375931061,1.0,1.0,resume/primary-R19-B05-A10/geometry-before.json,resume/primary-R19-B05-A10/geometry-after.json,resume/primary-R19-B05-A10/trial-qualification.json
+R19-B06-A01,1.1876752295411293,1.3729740711753187,1.0,1.0,resume/primary-R19-B06-A01/geometry-before.json,resume/primary-R19-B06-A01/geometry-after.json,resume/primary-R19-B06-A01/trial-qualification.json
+R19-B07-A05,1.1691925378968369,1.5583120512324955,1.0,1.0,resume/primary-R19-B07-A05/geometry-before.json,resume/primary-R19-B07-A05/geometry-after.json,resume/primary-R19-B07-A05/trial-qualification.json
+R19-B08-A01,2.16237195653006,2.3606419079928576,1.0,1.0,resume/primary-R19-B08-A01/geometry-before.json,resume/primary-R19-B08-A01/geometry-after.json,resume/primary-R19-B08-A01/trial-qualification.json
+R19-B09-A04,2.5186074193348205,2.5899762629569216,1.0,1.0,resume/primary-R19-B09-A04/geometry-before.json,resume/primary-R19-B09-A04/geometry-after.json,resume/primary-R19-B09-A04/trial-qualification.json
+R19-B10-A02,1.2502945681768305,1.1504430950669768,1.0,1.0,resume/primary-R19-B10-A02/geometry-before.json,resume/primary-R19-B10-A02/geometry-after.json,resume/primary-R19-B10-A02/trial-qualification.json

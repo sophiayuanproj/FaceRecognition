@@ -1,0 +1,246 @@
+{
+  "source": {
+    "source_file": "r19-live-encounters.json",
+    "source_sha256": "e49cc33fc600537cd6b7c27feebbd80fa865c3ba67ea308ee31bac2a03c31f8d",
+    "json_pointer": "/phases"
+  },
+  "method": "Phase order is preserved. Portrait IDs A–C replace source labels. A contiguous repeat of the same portrait is a continued hold. Saved counts use new_sightings. Each verified pair passed jpeg_hash_ok and observation_hash_ok. Indices are zero-based within the source array.",
+  "totals": {
+    "distinct_portraits": 3,
+    "separate_presentations": 10,
+    "saved_presentation_images": 10,
+    "images_per_presentation_min": 1,
+    "images_per_presentation_max": 1,
+    "blank_intervals": 11,
+    "saved_blank_images": 0,
+    "continued_hold_seconds": [
+      40.0
+    ],
+    "saved_images_during_continued_hold": 0,
+    "linked_frames": 411,
+    "preview_jpegs": 413,
+    "verified_image_observation_pairs": 10
+  },
+  "phase_records": [
+    {
+      "index": 0,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 17,
+      "preview_jpegs": 17,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 1,
+      "portrait": "A",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 13,
+      "preview_jpegs": 13,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 2,
+      "portrait": "A",
+      "phase": "continued_hold",
+      "seconds": 40.0,
+      "new_images": 0,
+      "paired_frames": 91,
+      "preview_jpegs": 92,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 3,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 4,
+      "portrait": "B",
+      "phase": "presentation",
+      "seconds": 7.0,
+      "new_images": 1,
+      "paired_frames": 14,
+      "preview_jpegs": 14,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 5,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 6,
+      "portrait": "C",
+      "phase": "presentation",
+      "seconds": 7.0,
+      "new_images": 1,
+      "paired_frames": 15,
+      "preview_jpegs": 15,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 7,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 8,
+      "portrait": "A",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 11,
+      "preview_jpegs": 11,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 9,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 10,
+      "portrait": "B",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 11,
+      "preview_jpegs": 11,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 11,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 12,
+      "portrait": "C",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 12,
+      "preview_jpegs": 13,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 13,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 14,
+      "portrait": "A",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 12,
+      "preview_jpegs": 12,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 15,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 16,
+      "portrait": "B",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 12,
+      "preview_jpegs": 12,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 17,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 17,
+      "preview_jpegs": 17,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 18,
+      "portrait": "C",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 12,
+      "preview_jpegs": 12,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 19,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 20,
+      "portrait": "A",
+      "phase": "presentation",
+      "seconds": 6.0,
+      "new_images": 1,
+      "paired_frames": 12,
+      "preview_jpegs": 12,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 21,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4.0,
+      "new_images": 0,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 0
+    }
+  ]
+}

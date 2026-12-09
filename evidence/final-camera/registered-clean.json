@@ -1,0 +1,51 @@
+{
+  "test": "Physical Nicla inference and gallery, with host-provided sensor-format tensors from source photographs",
+  "profile": "registered-staged-print",
+  "model_sha256": "77c227e713e26d8b4e923666e5cf207b71de5bfa15b38d03ca6a286d0d923fe8",
+  "source_manifest_sha256": "d4dd7251ebebbd462fcf8c7aa91ac92cac5e942e5ec22d24f3c907f6969af54a",
+  "threshold": 0.636565089225769,
+  "verified_assets": {
+    "gallery_sha256": "f44243c6a4b32d1d572bffaf4271a1f04ceaa9a8896bf0ecdff6d200d799e505",
+    "schedule_sha256": "d2877ee9660fa0cde05925f49eca2f9038d15a988204819735bb3c1991275c1c",
+    "asset_manifest_sha256": "79010406a6c8612c60c951e83187d198bfb84403e447590cb400a3f7df673954",
+    "decision_config_sha256": "1fc59b99fe14b919b17ee338ebe1750bd48869784d04b590dbb53d2dde953396"
+  },
+  "decisions_reconstructed_from_native_outputs": true,
+  "planned": 400,
+  "completed": 400,
+  "tallies": {
+    "host_acceptance_or_label_disagreements": 3,
+    "known": 100,
+    "unknown": 300,
+    "false_accept": 6,
+    "correct": 98,
+    "wrong_known": 0
+  },
+  "by_identity": {
+    "K01": {
+      "K01": 20
+    },
+    "K02": {
+      "K02": 19,
+      "REJECT": 1
+    },
+    "K03": {
+      "K03": 20
+    },
+    "K04": {
+      "K04": 19,
+      "REJECT": 1
+    },
+    "K05": {
+      "K05": 20
+    },
+    "OTHER": {
+      "REJECT": 294,
+      "K04": 2,
+      "K03": 4
+    }
+  },
+  "median_embedding_ms": 3114.504,
+  "p95_embedding_ms": 3119.673,
+  "raw_results_sha256": "710c3926f001d58a2cad5953997d08256ca292df09c0f412aa252dda41fab7b2"
+}

@@ -1,0 +1,9 @@
+episode,expected_face,frame_start_inclusive,frame_end_exclusive,frames,start_ms,end_ms_exclusive,duration_ms
+quiet-open,False,0,80,80,0,4000,4000
+far-outdoor,True,80,160,80,4000,8000,4000
+quiet-after-far,False,160,240,80,8000,12000,4000
+hallway-approach-medium,True,240,300,60,12000,15000,3000
+hallway-approach-near,True,300,360,60,15000,18000,3000
+quiet-night-glare,False,360,420,60,18000,21000,3000
+far-wet-lens,True,420,500,80,21000,25000,4000
+quiet-close,False,500,580,80,25000,29000,4000

@@ -1,0 +1,65 @@
+{
+  "evidence_scope": "real Windows independent Nicla power starts",
+  "status": "complete",
+  "planned_blocks": 10,
+  "qualified_independent_pairs": 10,
+  "attempts": 38,
+  "mean_delta_w": -0.049543528629784186,
+  "interval_95_w": [
+    -0.052115370611496487,
+    -0.046971686648071886
+  ],
+  "interval_method": "Student t across independent within-boot T minus S differences",
+  "s_first": 5,
+  "t_first": 5,
+  "functional": {
+    "fixed-small": {
+      "face_episodes": 40,
+      "matched_face_episodes": 30,
+      "missed_face_episodes": 10,
+      "quiet_episodes": 40,
+      "quiet_episodes_with_detection": 2,
+      "quiet_detections": 4,
+      "median_episode_start_to_first_match_ms": 645.25,
+      "median_first_detection_to_match_ms": 0.0,
+      "median_of_block_cycle_medians_ms": 249.0,
+      "detector_calls": 498,
+      "identity_runs": 158,
+      "identity_errors": 0,
+      "quiet_skips": 0
+    },
+    "scene-gated-small": {
+      "face_episodes": 40,
+      "matched_face_episodes": 30,
+      "missed_face_episodes": 10,
+      "quiet_episodes": 40,
+      "quiet_episodes_with_detection": 1,
+      "quiet_detections": 1,
+      "median_episode_start_to_first_match_ms": 1383.3,
+      "median_first_detection_to_match_ms": 0.0,
+      "median_of_block_cycle_medians_ms": 62.0,
+      "detector_calls": 160,
+      "identity_runs": 56,
+      "identity_errors": 0,
+      "quiet_skips": 579
+    }
+  },
+  "mean_power_w_by_arm": {
+    "capture-only": 0.6087218421276468,
+    "detector-only": 0.6701723863042423,
+    "fixed-small": 0.6802949161617922,
+    "scene-gated-small": 0.630751387532008
+  },
+  "percent_delta_from_fixed": -7.28265454478296,
+  "workload": {
+    "token": "power-bodycam-v1",
+    "sha256": "23c85e1af1e8554002e5ad3ecd9136f16e13ed97eb767996222361e8a2a926bf",
+    "duration_ms": 29000
+  },
+  "powered_restart_diagnostics": {
+    "completed_diagnostics": 4,
+    "functional_arms_passed": 16,
+    "raw_windows_passed": 11,
+    "all_checks_passed": 0
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "backend": "OpenMV target M7 libtflm cross-linked, Unicorn CPU instruction emulation",
+  "elf_sha256": "c27aa05bbed0da54b08e29ec161c9229ebd2755fe4561250c6cd5e57ad67740a",
+  "input_sha256": "adf9c6d86bd70754a8b29c74aac626685f1538727fa21eacef2f030270d3f28e",
+  "stages": [
+    {
+      "stage": "stage-00-registered.tflite",
+      "bytes": 12544,
+      "sha256": "5f6f914821c7a775df09d05ead24c71b2b2b5a92ffd23563b3b75f11649c4a4b",
+      "executed_patches": 1,
+      "emulated_host_wall_seconds": 0.006045150999999999
+    },
+    {
+      "stage": "stage-01-11.tflite",
+      "bytes": 50176,
+      "sha256": "45896f2b041c986365bdf97cf93b7a75a04d6fe76a98d671e73e0c12b304c9f2",
+      "executed_patches": 28,
+      "emulated_host_wall_seconds": 0.139210328
+    },
+    {
+      "stage": "stage-12-17.tflite",
+      "bytes": 50176,
+      "sha256": "4de7501be50aa46008dff4ee9ac89f1b0bb6a971594ed853d7068f4e1ed5a7ee",
+      "executed_patches": 7,
+      "emulated_host_wall_seconds": 0.03511278899999992
+    },
+    {
+      "stage": "stage-18-23.tflite",
+      "bytes": 50176,
+      "sha256": "4eefb84e35883916159b0d4019f80753e50c1edf4112947316bcfe053ce966bb",
+      "executed_patches": 7,
+      "emulated_host_wall_seconds": 0.034928137000000026
+    },
+    {
+      "stage": "stage-24-29.tflite",
+      "bytes": 50176,
+      "sha256": "6383af0e9d4e9611edf53c3d508404f87989b3664f225741a6f5d623ebb6496d",
+      "executed_patches": 7,
+      "emulated_host_wall_seconds": 0.03343605099999991
+    },
+    {
+      "stage": "stage-30-35.tflite",
+      "bytes": 50176,
+      "sha256": "08336a4b54e1d0add417f46ac832439186c3fc4f0f38dbef4002256580d4cb05",
+      "executed_patches": 7,
+      "emulated_host_wall_seconds": 0.03537867100000003
+    },
+    {
+      "stage": "stage-36-40.tflite",
+      "bytes": 25088,
+      "sha256": "82810c051b1a6697995c167ea89cf7993a63a2a58568a31f0b40eab705d77057",
+      "executed_patches": 14,
+      "emulated_host_wall_seconds": 0.06981258499999965
+    },
+    {
+      "stage": "stage-41-46.tflite",
+      "bytes": 25088,
+      "sha256": "1d0b80cefd23c90925dd6beef53634be91308f2054fb60c0bb197ed5959fda8e",
+      "executed_patches": 4,
+      "emulated_host_wall_seconds": 0.563325797
+    },
+    {
+      "stage": "stage-47-52.tflite",
+      "bytes": 25088,
+      "sha256": "c68b724ce0ca0edeef2d30d4a45b460253f6f9172d4926874223a13ce1a641f5",
+      "executed_patches": 4,
+      "emulated_host_wall_seconds": 0.5977070320000002
+    },
+    {
+      "stage": "stage-53-58.tflite",
+      "bytes": 25088,
+      "sha256": "5c5a54c29dc3bf6e237d56826c9ba55ddff0c78b6e6b0cd22e716d1e61821e2c",
+      "executed_patches": 4,
+      "emulated_host_wall_seconds": 0.6958877410000002
+    },
+    {
+      "stage": "stage-59-64.tflite",
+      "bytes": 25088,
+      "sha256": "b94be93fb89c5a78fb5a19eda955eeb7567bad162d84a9c40509ec5cb337a325",
+      "executed_patches": 4,
+      "emulated_host_wall_seconds": 0.5856740279999992
+    },
+    {
+      "stage": "stage-65-70.tflite",
+      "bytes": 25088,
+      "sha256": "c09428e31e4d97fcd832e135e42cee72b951e9ba753b2213fe1bf5eb1ee437a7",
+      "executed_patches": 4,
+      "emulated_host_wall_seconds": 0.5880688530000002
+    },
+    {
+      "stage": "stage-71-76.tflite",
+      "bytes": 25088,
+      "sha256": "377ab15f58cbd615b46ddba00568cdb8ca7ea7a2e277b624ab060f591ccea4c0",
+      "executed_patches": 4,
+      "emulated_host_wall_seconds": 0.6188307790000009
+    },
+    {
+      "stage": "stage-77-81.tflite",
+      "bytes": 6272,
+      "sha256": "8939e471aeb0971398fc1cd8a4e660020cb48ca8cc8b8e3f057284649c444f84",
+      "executed_patches": 7,
+      "emulated_host_wall_seconds": 1.0443709550000007
+    },
+    {
+      "stage": "stage-82-87.tflite",
+      "bytes": 6272,
+      "sha256": "12dc3be89d270471016c263a92964a48a935d28566ad4b11b710aa50cf528947",
+      "executed_patches": 1,
+      "emulated_host_wall_seconds": 0.18004697699999994
+    },
+    {
+      "stage": "stage-88-93.tflite",
+      "bytes": 6272,
+      "sha256": "300db2e60b0feaae36c3e62c8e5bf473c802e929ca36e8b1beb5e2be907d9f6a",
+      "executed_patches": 1,
+      "emulated_host_wall_seconds": 0.27095908299999927
+    },
+    {
+      "stage": "stage-94-99.tflite",
+      "bytes": 128,
+      "sha256": "d2bfac2a4fe6dfedb707d34684416bd57240cae97fea04dc0955a08e885b8253",
+      "executed_patches": 1,
+      "emulated_host_wall_seconds": 0.3315269289999998
+    },
+    {
+      "stage": "stage-100-head.tflite",
+      "bytes": 64,
+      "sha256": "b50cf3ae29613d1dc144b2b26201b20e33887cdcfa7ae1db6b1cf6584aef3765",
+      "executed_patches": 1,
+      "emulated_host_wall_seconds": 0.007969541000000469
+    }
+  ],
+  "direct_sha256": "b50cf3ae29613d1dc144b2b26201b20e33887cdcfa7ae1db6b1cf6584aef3765",
+  "output_int8": [
+    -95,
+    -119,
+    -115,
+    -128,
+    -123,
+    -65,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128,
+    -128
+  ]
+}

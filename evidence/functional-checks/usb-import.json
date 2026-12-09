@@ -1,0 +1,38 @@
+{
+  "source": {
+    "source_file": "offline-usb.json",
+    "source_sha256": "824855d1f47a30d8220b857b3cee2f95687253a9b3e961a036fe78157d05f9c7",
+    "json_pointer": "/import"
+  },
+  "method": "Three import snapshots in source order. Additional retained fields are from /detached and /checks. USB supplied power while the serial connection was closed.",
+  "import_snapshots": [
+    {
+      "imported_count": 22,
+      "last_import_count": 4,
+      "pending_photos": 18
+    },
+    {
+      "imported_count": 24,
+      "last_import_count": 2,
+      "pending_photos": 18
+    },
+    {
+      "imported_count": 24,
+      "last_import_count": 0,
+      "pending_photos": 18
+    }
+  ],
+  "serial_detached": [
+    {
+      "serial_open": false,
+      "connected": false
+    }
+  ],
+  "checks": [
+    {
+      "two_new": true,
+      "repeat_zero": true,
+      "both_verified": true
+    }
+  ]
+}

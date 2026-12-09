@@ -1,0 +1,15 @@
+{
+  "source": {
+    "source_file": "camera-campaign-540.json",
+    "source_sha256": "0f9a4b62666971d9338dd3f9998fb5b8c2917070f113868a94b4a1416eb54b2c",
+    "json_pointer": "/latency"
+  },
+  "unit": "milliseconds",
+  "latency": {
+    "roster-lfw-mfn-6112-77c227e713_identity_ms": {
+      "median": 3150.632,
+      "n": 360,
+      "p95": 3161.1329
+    }
+  }
+}

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A paired power and latency study of scene-gated face detection and identification on Arduino Nicla Vision. Paired physical measurements, full on-device inference, and reproducible analysis.">
+  <meta name="theme-color" content="#142638">
+  <title>Power-aware face identification · P04</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="index.html" aria-current="page"><span class="brand-mark">P04</span> Wearable face sensing</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#evidence">Evidence</a>
+      <a href="#recognition">Identification</a>
+      <a href="#results">Results</a>
+      <a href="report.html">Full report</a>
+      <a href="#artifacts">Artifacts</a>
+      <a href="https://github.com/sophiayuanproj/FaceRecognition">Code</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="project-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">UCLA ECE M202A / CS M213A · Fall 2026</p>
+        <h1 id="project-title">P04 Power-aware face identification on Nicla Vision</h1>
+        <p class="lead">A wearable camera can skip face inference between encounters. We measured what that saves and how reliably the Nicla names <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/FaceRecognition/control_center/registered_protocol.py#L16-L22" title="Five IDs and names in the live decoder">one of five enrolled people</a>.</p>
+        <p class="byline">Omri Steinberg-Tatman and Sophia Yuan</p>
+      <p class="evidence-tip">Select an underlined result or a value on a chart to open the data behind it.</p>
+        <div class="evidence-shortcuts" id="evidence" aria-label="Evidence and reproduction">
+          <a href="#workload">Watch the 29-second clip</a>
+          <a href="https://github.com/sophiayuanproj/FaceRecognition/releases/download/research-assets-2026-11-22/Nicla_R19_Mac_Return_Belkin_10_Pairs_Final.zip">Raw meter traces (41 MB ZIP)</a>
+          <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/power-methods.md">Reproduce the power result</a>
+          <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/paired-camera-decisions.csv">Per-photo Nicla decisions (CSV)</a>
+          <a href="report.html#outdoor-portraits">Outdoor results and full CSV</a>
+        </div>
+        <div class="actions">
+          <a class="button button-primary" href="report.html">Read the full report</a>
+          <a class="button button-secondary" href="downloads/P04_Final_Presentation.pdf">Final presentation (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-result" aria-label="Primary measured result">
+        <span class="value"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L8" title="Saved percentage relative to fixed input power (absolute decrease)">7.28%</a></span>
+        <span class="label">lower mean USB input power</span>
+        <p class="context">R19 small embedding model, with final names disabled. Each startup supplied <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/final-readiness-2026-11-12/RAW_POWER_REPLAY.json#L15-L25" title="Arm order in a matched start, including fixed-small and scene-gated-small">both schedules</a>. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/primary-points.csv">Paired measurements</a>.</p>
+        <div class="power-comparison" aria-label="Fixed pipeline 680.29 milliwatts; scene-gated pipeline 630.75 milliwatts">
+          <div class="power-row">
+            <div class="power-row-label"><span>Fixed pipeline</span><strong><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L9-L13" title="Fixed-small mean USB input power in milliwatts">680.29 mW</a></strong></div>
+            <div class="power-bar-track"><div class="power-bar" style="width:97.184%"></div></div>
+          </div>
+          <div class="power-row">
+            <div class="power-row-label"><span>Scene-gated pipeline</span><strong><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L9-L13" title="Scene-gated-small mean USB input power in milliwatts">630.75 mW</a></strong></div>
+            <div class="power-bar-track"><div class="power-bar gated" style="width:90.107%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workload" class="section">
+    <div class="container two-column">
+      <div>
+        <h2>What the camera saw during power testing</h2>
+        <p>We played this silent clip on a display facing the Nicla. A labeled face was on screen for <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/docs/assets/data/power-records/clip-intervals.csv?plain=1#L1-L9" title="Sum the expected-face intervals (4 + 3 + 3 + 4 seconds); divide by the recorded 29-second duration">14 of 29 seconds (48.3%)</a>. Near and medium hallway views meet at <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/VIDEO_MANIFEST.json#L634-L643" title="Near hallway begins at 15,000 ms using the same hallway photograph">15 seconds</a>.</p>
+        <p>The <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/docs/assets/data/power-records/clip-intervals.csv?plain=1#L1-L9" title="Four episodes are marked expected_face: true (time bounds are half-open)">four face intervals</a> span seconds <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/VIDEO_MANIFEST.json#L40-L49" title="Source face episode, exact start/end in milliseconds and expected_face label">4–8</a>, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/VIDEO_MANIFEST.json#L74-L83" title="Source face episode, exact start/end in milliseconds and expected_face label">12–15</a>, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/VIDEO_MANIFEST.json#L634-L643" title="Source face episode, exact start/end in milliseconds and expected_face label">15–18</a> and <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/VIDEO_MANIFEST.json#L1208-L1217" title="Source face episode, exact start/end in milliseconds and expected_face label">21–25</a>. All other frames show background.</p>
+        <p class="small"><a href="https://raw.githubusercontent.com/sophiayuanproj/FaceRecognition/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/power-bodycam-v1.webm">Download original WebM</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/VIDEO_MANIFEST.json">Frame and episode labels</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/optical-clip/README.md">Regenerate the clip</a></p>
+      </div>
+      <div><video controls playsinline preload="none" width="800" height="800" aria-label="Silent optical stimulus used for all R19 power windows" aria-describedby="clip-description">
+        <source src="https://raw.githubusercontent.com/sophiayuanproj/FaceRecognition/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/power-bodycam-v1.webm" type="video/webm">
+        <a href="https://raw.githubusercontent.com/sophiayuanproj/FaceRecognition/main/work/project-research-v5/bench/live-pipeline-20261110/conditions/power/power-bodycam-v1.webm">Download the test clip</a>
+      </video><p class="small" id="clip-description">The player shows the display stimulus. The USB meter measured the Nicla as its own camera photographed the screen.</p></div>
+    </div>
+  </section>
+
+  <section id="recognition" class="section section-wash">
+    <div class="container">
+      <div class="section-header"><h2><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/registered_setup/mirrored/nicla_mirror.py#L83-L90" title="The camera supplies one eligible crop to run_from_crop once">One face crop, one identification pass</a></h2><p>The same camera inputs reached <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L37-L52" title="Primary cohort, stock orientation and mirrored orientation">two on-board recognition runs</a>. Mirroring a usable crop improved correct naming on the original enrolled set and reduced false names in <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirrored-camera-decisions.csv?plain=1#L1-L791" title="Primary and follow-up per-photo decisions in both orientations">both unfamiliar sets</a>.</p></div>
+      <div class="two-column"><div><div class="linked-plot">
+  <img src="assets/figures/11-mirrored-crop.svg" alt="Standard and mirrored crops yielded 70% and 72% correct names on the original set and 60% on the enrolled repeats. False names fell from 1.3% to 0.7% and from 4% to 1%." loading="lazy">
+  <a class="chart-source" style="left:0%;top:31%;width:50%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L39-L40" aria-label="Primary, standard: 70.0% of enrolled portraits correctly named" title="Primary, standard: 70.0% of enrolled portraits correctly named"></a>
+  <a class="chart-source" style="left:52%;top:31%;width:48%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L42-L43" aria-label="Primary, standard: 1.3% of unfamiliar portraits falsely named" title="Primary, standard: 1.3% of unfamiliar portraits falsely named"></a>
+  <a class="chart-source" style="left:0%;top:42.7%;width:50%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L47-L48" aria-label="Primary, mirrored: 72.0% of enrolled portraits correctly named" title="Primary, mirrored: 72.0% of enrolled portraits correctly named"></a>
+  <a class="chart-source" style="left:52%;top:42.7%;width:48%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L50-L51" aria-label="Primary, mirrored: 0.7% of unfamiliar portraits falsely named" title="Primary, mirrored: 0.7% of unfamiliar portraits falsely named"></a>
+  <a class="chart-source" style="left:0%;top:54.4%;width:50%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L15-L16" aria-label="Follow-up, standard: 60.0% of enrolled portraits correctly named" title="Follow-up, standard: 60.0% of enrolled portraits correctly named"></a>
+  <a class="chart-source" style="left:52%;top:54.4%;width:48%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L18-L19" aria-label="Follow-up, standard: 4.0% of unfamiliar portraits falsely named" title="Follow-up, standard: 4.0% of unfamiliar portraits falsely named"></a>
+  <a class="chart-source" style="left:0%;top:66.1%;width:50%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L23-L24" aria-label="Follow-up, mirrored: 60.0% of enrolled portraits correctly named" title="Follow-up, mirrored: 60.0% of enrolled portraits correctly named"></a>
+  <a class="chart-source" style="left:52%;top:66.1%;width:48%;height:9%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L26-L27" aria-label="Follow-up, mirrored: 1.0% of unfamiliar portraits falsely named" title="Follow-up, mirrored: 1.0% of unfamiliar portraits falsely named"></a>
+  <a class="chart-source" style="left:35%;top:87%;width:18%;height:7%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/people-and-uncertainty.json#L5-L16" aria-label="Original cohort: 30 unfamiliar people" title="Original cohort: 30 unfamiliar people"></a>
+  <a class="chart-source" style="left:4%;top:12%;width:70%;height:7%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/registered_setup/mirrored/nicla_mirror.py#L80-L89" aria-label="One identity inference per eligible camera crop" title="One identity inference per eligible camera crop"></a>
+  <a class="chart-source" style="left:0%;top:87%;width:35%;height:7%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L37-L43" aria-label="Original cohort: 100 enrolled photos and 300 unfamiliar photos" title="Original cohort: 100 enrolled photos and 300 unfamiliar photos"></a>
+  <a class="chart-source" style="left:53%;top:87%;width:47%;height:7%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L13-L19" aria-label="Follow-up: 50 enrolled presentations and 200 unfamiliar portraits" title="Follow-up: 50 enrolled presentations and 200 unfamiliar portraits"></a>
+</div>
+<div class="plot-tools"><details><summary>Chart values and source rows</summary>
+  <ul>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L39-L40">Primary, standard: 70.0% of enrolled portraits correctly named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L42-L43">Primary, standard: 1.3% of unfamiliar portraits falsely named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L47-L48">Primary, mirrored: 72.0% of enrolled portraits correctly named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L50-L51">Primary, mirrored: 0.7% of unfamiliar portraits falsely named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L15-L16">Follow-up, standard: 60.0% of enrolled portraits correctly named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L18-L19">Follow-up, standard: 4.0% of unfamiliar portraits falsely named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L23-L24">Follow-up, mirrored: 60.0% of enrolled portraits correctly named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L26-L27">Follow-up, mirrored: 1.0% of unfamiliar portraits falsely named</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/people-and-uncertainty.json#L5-L16">Original cohort: 30 unfamiliar people</a></li>
+  <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/registered_setup/mirrored/nicla_mirror.py#L80-L89">One identity inference per eligible camera crop</a></li>
+  <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L37-L43">Original cohort: 100 enrolled photos and 300 unfamiliar photos</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L13-L19">Follow-up: 50 enrolled presentations and 200 unfamiliar portraits</a></li>
+  </ul>
+</details><a href="assets/figures/11-mirrored-crop.svg">Full-size chart</a></div><p class="small"><a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirrored-camera-decisions.csv">Per-photo orientation comparison</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/recognition-methods.md">Scoring and denominators</a></p></div>
+      <div><h3>Reading the camera test</h3><p>The original cohort contained <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/camera-breakdown.csv?plain=1#L8" title="Known LFW photo count in the camera ledger">100 enrolled photos</a> and <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/camera-breakdown.csv?plain=1#L9" title="Unfamiliar LFW photo count in the camera ledger">300 unfamiliar photos</a> of <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/people-and-uncertainty.json#L14-L16" title="Number of people in the primary unfamiliar LFW group">30 people</a>. The second cohort repeated <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror.json#L13-L19" title="Known presentations in the separate follow-up cohort">50 enrolled photos</a> at new renderings and added <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/NUMERICAL_QA.json#L37-L39" title="200 new stranger subjects in 250 follow-up exposures, with 50 enrolled repeats">one portrait from each of 200 new unfamiliar people</a>. Acquisition misses count.</p><p>For usable camera crops, the stronger model took about <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/functional-checks/camera-identity-latency.json#L7-L12" title="Median 3,150.632 ms for 360 scored camera crops">3.15 seconds</a> at the median. In a separate live check it named <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L3-L6" title="Live optical check: 8 correct names among 10 enrolled presentations">eight of ten enrolled repeats</a> and declined a name for <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json#L7-L8" title="Live optical check: 10 unfamiliar presentations and zero false names">all ten stranger repeats</a>. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/camera-exposures.csv">Per-exposure camera rows</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/mirror-live.json">Live repeat decisions</a>.</p><a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/RESULTS.md">Read the decisions and methods</a></div></div>
+    </div>
+  </section>
+  <section id="results" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>The power cost of checking every frame</h2>
+        <p>On the original R19 firmware, the fixed and gated pipelines used the same awake camera, native Haar detector, compact INT8 model, and configured capture interval. The controller changed when the detector ran.</p>
+      </div>
+      <div class="result-summary">
+        <div class="result-item"><span class="metric"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L2-L4" title="Magnitude of paired mean gated-minus-fixed power difference, in milliwatts">49.54 mW</a></span><span class="metric-label">mean paired power saving</span><span class="metric-detail"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L3-L8" title="Paired confidence limits for gated minus fixed, sign-reversed for savings">95% t interval · 46.97–52.12 mW</a></span></div>
+        <div class="result-item"><span class="metric"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/qualified-episodes.csv?plain=1#L1-L161" title="Each full policy matched at least one box for 30 of 40 scheduled face segments">75%</a></span><span class="metric-label">scripted face episodes matched by each policy</span><span class="metric-detail">The same <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/qualified-episodes.csv?plain=1#L2-L17" title="For both schedules: medium, near and wet-lens segments matched; far-outdoor missed">three of four clip segments</a></span></div>
+        <div class="result-item"><span class="metric"><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/docs/assets/data/power-records/campaign-status.json#L23-L38" title="Median first_matched_face_ms among matched segments: fixed 645.25 ms, gated 1,383.30 ms">0.65 → 1.38 s</a></span><span class="metric-label">median time to first matched face</span><span class="metric-detail">Computed among matched episodes</span></div>
+      </div>
+      <figure>
+        <div class="linked-plot">
+  <img src="assets/figures/01_paired_power.png" alt="Mean paired input power is 49.54 milliwatts lower with scene gating, with a 95 percent paired t interval from 46.97 to 52.12 milliwatts." width="2400" height="1050" loading="lazy">
+  <a class="chart-source" style="left:0%;top:0%;width:100%;height:19%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L3-L8" aria-label="Mean saving, 49.54 mW, and paired confidence interval" title="Mean saving, 49.54 mW, and paired confidence interval"></a>
+  <a class="chart-source" style="left:5%;top:26%;width:89%;height:30%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L3" aria-label="Mean, −49.54 mW (gated minus fixed)" title="Mean, −49.54 mW (gated minus fixed)"></a>
+  <a class="chart-source" style="left:6%;top:56%;width:89%;height:16%" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L4-L7" aria-label="95% paired interval, −52.12 to −46.97 mW" title="95% paired interval, −52.12 to −46.97 mW"></a>
+</div>
+<div class="plot-tools"><details><summary>Chart values and source rows</summary>
+  <ul>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L3-L8">Mean saving, 49.54 mW, and paired confidence interval</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L3">Mean, −49.54 mW (gated minus fixed)</a></li>
+    <li><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L4-L7">95% paired interval, −52.12 to −46.97 mW</a></li>
+  </ul>
+</details><a href="assets/figures/01_paired_power.png">Full-size chart</a></div>
+        <figcaption>The mean paired saving and interval describe the accepted physical starts on this bench. <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/qualified-episodes.csv?plain=1#L1-L161" title="In each far-outdoor row, matched_faces is zero for both arms">Both policies missed the far-outdoor segment in every replay</a>. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/primary-points.csv">Paired power differences by board start</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/qualified-episodes.csv">Episode rows</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/analysis/make_figures.py">Plot script</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/power-methods.md">Power and scoring methods</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="system" class="section section-wash">
+    <div class="container">
+      <div class="section-header">
+        <h2>From camera frame to saved encounter</h2>
+        <p>The Nicla runs the full processing path. The localhost dashboard shows the frame, detector box, crop, model output, and timing linked by boot ID, frame ID, and JPEG hash.</p>
+      </div>
+      <ol class="pipeline" aria-label="On-device processing pipeline">
+        <li><strong>Capture</strong><span>Centered <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/bench/release/runtime_config.json#L18-L30" title="Centered QVGA and VGA sensor-window dimensions">240 × 240</a> grayscale frame</span></li>
+        <li><strong>Schedule</strong><span>Fixed processing or a scene-change / periodic check</span></li>
+        <li><strong>Detect</strong><span>Native OpenMV Haar face box</span></li>
+        <li><strong>Crop</strong><span>Valid <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/bench/release/runtime_config.json#L133-L140" title="Input tensor height and width">96 × 96</a> model input</span></li>
+        <li><strong>Identify &amp; record</strong><span><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/bench/release/runtime_config.json#L128-L145" title="Compact embedding backend, integer data type, input shape and model file">Compact INT8 embedding</a>, gallery match and encounter</span></li>
+      </ol>
+      <p class="small"><a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/bench/release/runtime_config.json">Metered application settings</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/registered_setup/README.md">Recognition configurations</a></p>
+      <div class="two-column">
+        <div>
+          <h3>Working prototype</h3>
+          <p>Live inference, video with inference, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/final-readiness-2026-11-12/SIGHTINGS_QA_R19.md?plain=1#L11-L17" title="Saved JPEGs, separated presentations, continuous hold and blank controls">one photo per confirmed encounter</a>, bounded on-board photo storage, and duplicate-safe USB import are implemented. The gallery supports explicit manual filing under <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/FaceRecognition/control_center/web/device_ui.js#L28" title="Gallery assignments implemented by the dashboard">Person 1–5 and Other</a>.</p>
+        </div>
+        <div>
+          <h3><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/FaceRecognition/control_center/registered_protocol.py#L16-L22" title="Installed decoder IDs and public names">Five-person gallery</a></h3>
+          <p>The final portrait gallery covers George W. Bush, Colin Powell, Tony Blair, Donald Rumsfeld and Gerhard Schröder. A usable face receives <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/FaceRecognition/control_center/registered_protocol.py#L16-L22" title="Accepted identity-to-name mapping in the installed decoder">one of those names</a> or an unknown/uncertain result. The earlier SurvFace gallery remains available for historical comparisons.</p>
+        </div>
+      </div>
+      <p class="small">On-board storage and import passed with USB power and a detached host serial connection. The team also operated the compact application from a power bank. Photo saving was disabled during the power comparison. <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/final-readiness-2026-11-12/SIGHTINGS_QA_R19.md">Photo-saving test record</a> · <a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/bench/RELEASE_HASHES.json">Metered release files</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-column">
+      <div>
+        <h2>What the study covers</h2>
+        <p><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/final-readiness-2026-11-12/RAW_POWER_REPLAY.json#L15-L25" title="The accepted board start lists the four scheduled workloads">Four workloads</a> separate camera capture, detector work, and the <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/final-camera/r19-power.json#L9-L13" title="Fixed-small and scene-gated-small workload means">two full pipelines</a>. Each accepted start supplies matched measurement windows, with the order of fixed and gated inference balanced across starts.</p>
+        <p>We also tested compact, adaptive and registered recognition, real camera inputs at different sizes and lighting, direct on-chip inference, and unknown people outside the enrollment set.</p>
+        <a href="report.html#experiment">Read the experimental design</a>
+      </div>
+      <div>
+        <h2>Where the results apply</h2>
+        <p>The main result describes <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/work/project-research-v5/final-readiness-2026-11-12/FINAL_READINESS.md?plain=1#L16" title="Instrument and board setup recorded by the experimenters">one board, one meter, and one repeated optical workload</a>. The FNIRSI meter had no independent calibration. The newer optical recognition study uses portraits displayed to a fixed Nicla. A moving body camera introduces different angles, light and motion.</p>
+        <a href="report.html#limits">Read the limitations</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="artifacts" class="section section-wash">
+    <div class="container">
+      <div class="section-header">
+        <h2>Read, run, reproduce</h2>
+        <p>The public repository contains the device source, complete deployed models, dashboard, training workflows and pinned result tables. Read the <a href="report.html#contributions">team contributions</a> or open the <a href="demo.html">recorded demo fallback</a> to see a saved board result.</p>
+      </div>
+      <div class="two-column">
+        <ul class="link-list">
+          <li><strong>Final presentation · updated December 5, 2026</strong><span><a href="downloads/P04_Final_Presentation.pdf">PDF slides</a> · <a href="downloads/P04_Final_Presentation.pptx">Editable PowerPoint</a> · <a href="https://docs.google.com/presentation/d/1iLH8Lgq8-CJcDHaLRV2LsrwlGtsxzQhTMOAYsEk2yN4/edit">Classroom Google Slides</a></span></li>
+          <li><strong>Midterm checkpoint · November 10, 2026</strong><span><a href="downloads/P04_Midterm_Checkpoint.pdf">PDF slides</a> · <a href="downloads/P04_Midterm_Checkpoint.pptx">Editable PowerPoint</a></span></li>
+          <li><strong>Final report · updated December 5, 2026</strong><span><a href="downloads/P04_Final_Report.pdf">Research paper (PDF)</a> · <a href="downloads/paper-source.zip">Editable LaTeX source</a></span></li>
+        </ul>
+        <ul class="link-list">
+          <li><a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/registered_setup/README.md">Code and dashboard setup</a><span><a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/README.md#quick-start" title="Supported Python version in the project setup instructions">Python 3.12</a> on macOS or Windows. The application runs on localhost.</span></li>
+          <li><a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/evidence/README.md">Reproduce the power result</a><span>Restore the raw reports and replay the qualified paired comparisons.</span></li>
+          <li><a href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/TRAINING.md">Training and dataset provenance</a><span>Frozen roles, <a class="data-link" href="https://github.com/sophiayuanproj/FaceRecognition/blob/main/paper/data/host-recognition-roots.csv?plain=1#L1-L31" title="Ten distinct fit seeds appear under each evaluated route">ten-seed campaigns</a>, exports, calibration, and data restoration.</span></li>
+          <li><a href="https://github.com/sophiayuanproj/FaceRecognition/releases/tag/research-assets-2026-11-22">Research assets</a><span>Earlier fitted artifacts and raw R19 power evidence.</span></li>
+        </ul>
+      </div>
+      <p><a href="https://github.com/sophiayuanproj/FaceRecognition/releases/tag/final-submission-2026-12-05-r2">December 5 software and results archive (with checksums)</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div><p><strong>Power-aware face identification</strong></p><p>Omri Steinberg-Tatman · Sophia Yuan</p></div>
+    <div><p>UCLA ECE M202A / CS M213A · Fall 2026</p><a href="https://github.com/sophiayuanproj/FaceRecognition">Project repository</a></div>
+  </div>
+</footer>
+</body>
+</html>

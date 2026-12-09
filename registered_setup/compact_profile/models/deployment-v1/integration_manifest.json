@@ -1,0 +1,65 @@
+{
+  "D_gallery_calibration": {
+    "final_role_accessed": false,
+    "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/embedding_gallery_calibration.json",
+    "sha256": "40654f1f71f02f2ef9f0c4cf6f9d0b89986d5af343e28c5ddec752ab267dfadf",
+    "threshold": 0.7570824027061462
+  },
+  "created_utc": "2026-10-30",
+  "files": {
+    "detector_gray_fomo_int8.tflite": {
+      "bytes": 10160,
+      "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/detector_gray_fomo_int8.tflite",
+      "sha256": "4a484c9b56f806b4d13b603e66c3f7df60012ac74149e7a28655ddd497e5195c",
+      "source": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-28/job-c-train-detection-and-make/outputs/C/models/trained/cheap_sepconv_16/seed-20261102/detector_full_int8.tflite"
+    },
+    "embedding_gallery_calibration.json": {
+      "bytes": 621,
+      "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/embedding_gallery_calibration.json",
+      "sha256": "40654f1f71f02f2ef9f0c4cf6f9d0b89986d5af343e28c5ddec752ab267dfadf",
+      "source": "retrained offline candidate"
+    },
+    "identity_classifier_a025_int8.tflite": {
+      "bytes": 327072,
+      "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/identity_classifier_a025_int8.tflite",
+      "sha256": "8be1d461ae1606fd7d6be4295049e7e47f0c7516323cb9f5889e7346b9b9ca55",
+      "source": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/work/project-finish-v4/runs/E/roots/capacity_a025/seed-20261101/exports/full_int8_ptq_train_only_rep.tflite"
+    },
+    "identity_embedding_a010_int8.tflite": {
+      "bytes": 80928,
+      "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/identity_embedding_a010_int8.tflite",
+      "sha256": "4fc0be4f44e2b94984b2058ee51d974c68769bf954ac869bec343050c1b4d980",
+      "source": "retrained offline candidate"
+    }
+  },
+  "gallery": {
+    "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/fixed_roster_gallery.json",
+    "prototype_sha256": "31c232632ecc3ee3e68878634f8965c98075bf6ec8c3d1b3393cb5b8fad5132e",
+    "sha256": "fc4889b5b04df8c20866f2ee103aa9b68f6b1c0e497ba6a9e80e3877a39544ff",
+    "status": "ready"
+  },
+  "labels": {
+    "class_order": [
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K05",
+      "OTHER"
+    ],
+    "classifier_path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/identity_classifier_a025_int8.txt",
+    "classifier_sha256": "ffe5362e8fe16d53526aa5f1342d1f0f7b3b4115f21022e3d5ca52b39ac562b7",
+    "detector_path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/models/deployment-v1/detector_gray_fomo_int8.txt",
+    "detector_sha256": "4906796f240d09d35ca93217806fa4ecbb150f976f58dc1cde1bca45986bc18a"
+  },
+  "runtime_config": {
+    "path": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/FaceRecognition/firmware/runtime_config.json",
+    "sha256": "c9c1d5eebc68a89ad7c042bad87f390ec1024fc1b8127396fdb3167d9863ec6e"
+  },
+  "schema": "wearable-integration-artifacts-1",
+  "source_receipts": {
+    "C": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-28/job-c-train-detection-and-make/outputs/C/reports/RESULT.json",
+    "D": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/work/project-finish-v4/handoffs/D/RESULT.json",
+    "E": "/Users/omristeinberg-tatman/Documents/Codex/2026-10-04/ok-x20/work/project-finish-v4/handoffs/E/RESULT.json"
+  }
+}

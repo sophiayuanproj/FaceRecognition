@@ -1,0 +1,54 @@
+{
+  "bodycam-hallway-medium": {
+    "collection": "WIDER FACE validation",
+    "filename": "31--Waiter_Waitress/31_Waiter_Waitress_Waiter_Waitress_31_932.jpg",
+    "source_sha256": "19f05e5caa46939eda07e9189f59a5881364025835da683ca7b116785ae9d6cb",
+    "box_xywh": [
+      472,
+      288,
+      100,
+      146
+    ],
+    "width_fraction": 0.27
+  },
+  "conditions-wet-lens-outdoor-far": {
+    "collection": "WIDER FACE validation",
+    "filename": "6--Funeral/6_Funeral_Funeral_6_1005.jpg",
+    "source_sha256": "c42918f735382cb0865118a22e5cd76e7197f0cbc53fd4be7b7a48e94bc33862",
+    "box_xywh": [
+      497,
+      184,
+      99,
+      133
+    ],
+    "width_fraction": 0.135
+  },
+  "bodycam-outdoor-sunny-far": {
+    "collection": "WIDER FACE validation",
+    "filename": "38--Tennis/38_Tennis_Tennis_38_94.jpg",
+    "source_sha256": "7b5347b0a0ef1001bdf64950eba7a2cd1a0f4a23b0929f2e37339eb30d299456",
+    "box_xywh": [
+      468,
+      64,
+      80,
+      102
+    ],
+    "width_fraction": 0.135
+  },
+  "conditions-control-overcast-lane": {
+    "collection": "PASS v3",
+    "filename": "bc30b627882ea71ada8311934e67add5.jpg",
+    "source_url": "https://multimedia-commons.s3-us-west-2.amazonaws.com/data/images/bc3/0b6/bc30b627882ea71ada8311934e67add5.jpg",
+    "author": "Creative Wiltshire",
+    "license": "CC BY 2.0 (Flickr Attribution License)",
+    "source_sha256": "a458b3e4c2432ba2742f60c7d19c6e28f9382e8a0fdebd1ac9807ae6d8fdcea2"
+  },
+  "conditions-control-night-lamp-glare": {
+    "collection": "PASS v3",
+    "filename": "f7e91fd26b6ff3a5c7a15ec7e6b533e.jpg",
+    "source_url": "https://multimedia-commons.s3-us-west-2.amazonaws.com/data/images/f7e/91f/f7e91fd26b6ff3a5c7a15ec7e6b533e.jpg",
+    "author": "Ted & Dani",
+    "license": "CC BY 2.0 (Flickr Attribution License)",
+    "source_sha256": "690366bbf2894de13696bfac30c7ef4d44f8924812d07981a263ee07e6411e4f"
+  }
+}

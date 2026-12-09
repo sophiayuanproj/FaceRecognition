@@ -1,0 +1,33 @@
+{
+  "source_sha256": "9c93b862472fef64b3c4a0cfc7850cada27cd8d5437759f3a9431927514d0196",
+  "estimands": "Correct naming of enrolled photographs; false naming of unfamiliar photographs. Subject-level bootstrap is descriptive, conditional on this convenience sample and screen apparatus. Five enrolled identities make generalization especially uncertain. A zero event result yields a degenerate empirical bootstrap.",
+  "results": {
+    "LFW/known": {
+      "people": 5,
+      "exposure_weighted": 0.7,
+      "subject_resampling_95_percentile": [
+        0.66,
+        0.74
+      ],
+      "people_with_at_least_one_event": 5
+    },
+    "LFW/unfamiliar": {
+      "people": 30,
+      "exposure_weighted": 0.013333333333333334,
+      "subject_resampling_95_percentile": [
+        0.0033333333333333335,
+        0.02666666666666667
+      ],
+      "people_with_at_least_one_event": 4
+    },
+    "ChokePoint/unfamiliar": {
+      "people": 15,
+      "exposure_weighted": 0.0,
+      "subject_resampling_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "people_with_at_least_one_event": 0
+    }
+  }
+}

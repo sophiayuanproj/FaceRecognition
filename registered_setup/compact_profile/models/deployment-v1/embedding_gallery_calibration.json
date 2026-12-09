@@ -1,0 +1,16 @@
+{
+  "final_role_accessed": false,
+  "known_count": 50,
+  "model_id": "print-balanced09-4fc0be4f44e2",
+  "model_sha256": "4fc0be4f44e2b94984b2058ee51d974c68769bf954ac869bec343050c1b4d980",
+  "operating_point": "Balanced calibration setting, selected on known correct acceptance and unknown rejection; no fixed false-accept cap",
+  "prototype_sha256": "31c232632ecc3ee3e68878634f8965c98075bf6ec8c3d1b3393cb5b8fad5132e",
+  "roles_used": [
+    "threshold_calibration",
+    "unknown_calibration"
+  ],
+  "schema": "nicla-gallery-calibration-v1",
+  "status": "ready",
+  "threshold": 0.7570824027061462,
+  "unknown_count": 300
+}

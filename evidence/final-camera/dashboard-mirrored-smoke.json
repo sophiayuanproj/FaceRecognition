@@ -1,0 +1,98 @@
+{
+  "scope": "Three consecutive physical captures of one alignment portrait through the published dashboard engine; implementation check.",
+  "observations": [
+    {
+      "frame_id": "ad66e4158f55497cb9e5673af8949193",
+      "status": "KNOWN_IDENTITY",
+      "assigned": "K01",
+      "name": "George W. Bush",
+      "face_count": 1,
+      "identity_ran": true,
+      "timings_ms": {
+        "capture": 144.42,
+        "detect": 249.05,
+        "identity": 3145.96
+      },
+      "reason": "above_gallery_threshold_band",
+      "score": 0.821676,
+      "crop_xywh": [
+        69,
+        93,
+        98,
+        98
+      ],
+      "frame_sha256": "e628fde1a7e3869d31696e1b2ad380cb27f6d01de396cba4a594fb0a1c59d5b4",
+      "crop_sha256": "47a2a6c09729353a0c822496d3e8fd42a319ed4b92c0085765f2bfe53f26a398",
+      "input_sha256": "58bd83b33ab8b80f6346c193b8fa1585f6e6c647a14da69461c3cd72825c110b",
+      "output_sha256": "6a20b3346f7eeb23fac9e5c6a63c9c837edcf4b8d0b6cebf1f17c613c9a7a969",
+      "model_id": "roster-lfw-mfn-6112-77c227e713",
+      "profile": "mirrored",
+      "route": "mirrored_registered",
+      "round_trip_ms": 5915.2,
+      "utc": "2026-12-06T06:28:01.595+00:00",
+      "number": 1
+    },
+    {
+      "frame_id": "35dcc54da1214aecb0ff271bd732f140",
+      "status": "KNOWN_IDENTITY",
+      "assigned": "K01",
+      "name": "George W. Bush",
+      "face_count": 1,
+      "identity_ran": true,
+      "timings_ms": {
+        "capture": 39.8,
+        "detect": 246.95,
+        "identity": 3152.8
+      },
+      "reason": "above_gallery_threshold_band",
+      "score": 0.8250656,
+      "crop_xywh": [
+        69,
+        93,
+        98,
+        98
+      ],
+      "frame_sha256": "87717a2e1e3a472f0d4724b8aafec87b7c2b0ca5fbdc7c86b4bb762a0c65fe45",
+      "crop_sha256": "a80f86f77498f652f448d6a41aa26fd3e3c5109925e787700c9f6e7b28a61e46",
+      "input_sha256": "6327c9042c7465e1751a28116cbdb6f6b5eae4b38241a1bf3b4f0ba5818043de",
+      "output_sha256": "708a872ae339d49ce534908f6cab2bc3b93b688e5eeb357ea91b7c131f268c9a",
+      "model_id": "roster-lfw-mfn-6112-77c227e713",
+      "profile": "mirrored",
+      "route": "mirrored_registered",
+      "round_trip_ms": 3628.5,
+      "utc": "2026-12-06T06:28:05.223+00:00",
+      "number": 2
+    },
+    {
+      "frame_id": "1214e0e85d354e5e883e8dbb0121d8c8",
+      "status": "KNOWN_IDENTITY",
+      "assigned": "K01",
+      "name": "George W. Bush",
+      "face_count": 1,
+      "identity_ran": true,
+      "timings_ms": {
+        "capture": 69.34,
+        "detect": 247.29,
+        "identity": 3160.05
+      },
+      "reason": "above_gallery_threshold_band",
+      "score": 0.8319326,
+      "crop_xywh": [
+        69,
+        93,
+        98,
+        98
+      ],
+      "frame_sha256": "be6f63c3ed6d2dbfec8480d962ff02374fd6acd45e1a115d45791e517ebcc63d",
+      "crop_sha256": "1e68b1f59da2e6b8730c08f064c81ff070549122366a343d5e59ce9485630267",
+      "input_sha256": "4949d4e3751f271f255ffaf8bad58f19cb08d0c93c173c67c444e269aea3c202",
+      "output_sha256": "6b267d6cfa1ceb91049ea2231a43ba187ebd40fa4751f141415cfc47927ec89e",
+      "model_id": "roster-lfw-mfn-6112-77c227e713",
+      "profile": "mirrored",
+      "route": "mirrored_registered",
+      "round_trip_ms": 3672.7,
+      "utc": "2026-12-06T06:28:08.896+00:00",
+      "number": 3
+    }
+  ]
+}

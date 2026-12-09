@@ -1,0 +1,993 @@
+{
+  "known_development": {
+    "groups": [
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "attempts": 4,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "034e9cbf46ea267dc61e3f0cd6fd72fd210373c6319e4a893b26c2c2e4905de0",
+          "4bc15729e5b5025a43269a3a46ca0a3318e690694f4948cab7359b8d174bf87c",
+          "a7011d83153e71985791ecc2a69b190ec9d17646052eab4661c0d58a6068dd68",
+          "af1c55c47e1ac7975309372135eaa95325018baa725270862f3896d0d5ea6c05"
+        ],
+        "group_sha256": "4e25c13e650ab55e3b8fa6e1be86e9276703ffd315c41a6d74dca1b2fc8641ab",
+        "label": "K05"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 4,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "14d1aa9f3855178d2319a6c93b4fa429c634854e0a3edb9e8a76eb9e8d3cf5a3",
+          "1c835780a30814b7effa659bb7b0aa3480993bb677d9536eb940c769ac30d8fd",
+          "1ee83d70f145e686565320c508412991b08cd1318a9c8e18503e9e173841439c",
+          "7c7d57967aaeff8b92aca6a7c7e89050bb3578ee28cb7c4ea31968596f2015ca"
+        ],
+        "group_sha256": "83b9ff92d33c9dcf9d22da510c5785d77fd88bf3e34b87c66c6c685d81296d1d",
+        "label": "K01"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "attempts": 4,
+        "boxcrop": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "302d52c3fed91ae0944aa276e5b2bb30e2471903780dca1110816848030b1aa0",
+          "5b98506fcea16692199e986d9e7b616d445a5c458cc7991c209b1bb8405373ca",
+          "751cf39c6aa6b581a36bd09495374e33c57b479aeddd993f39a046c40ead374e",
+          "9709e3bb60009af0c0f4645b85f99f1db1983aaaf3652f1451e6e6e9a46c16d2"
+        ],
+        "group_sha256": "25995180277fdf3c524fc3e98748e1130c26d4cc1d624ad9cd7877ea6ff156bf",
+        "label": "K04"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "attempts": 4,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "331d0ec4a2c502b99701d40ad0d638252675d2d52c2396d7704e04ffa1f848f9",
+          "6f1f06c1e7f57be9536411a021f3707c4c1b345635660d1f99b79d78bfe6e7de",
+          "819c7cbf917d6ca5283c878aa2e61666b4c65795092d54c4a2c10397f5c98262",
+          "ddf00fb97ea0415bb57c8cbac6f273934b933d718aba276a07e20c19f4d47dbf"
+        ],
+        "group_sha256": "d824c36baf7d5e1d9eb7bc682d5d06c6d740efd435285285ff5f261e404c6a1c",
+        "label": "K02"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 4,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "0764e886b659ae3f16e0f054c294d6e4b7c8341731384a42e05fe697f0f7a549",
+          "727bb9560faf4176a1ce0a7a1ffe6432be2eb17c273d2e893b0641d07f7d26d1",
+          "c005dbad9d8b161e68ac0651222a1d2b8856e63e2cbd41daf9728dbd8129ec7e",
+          "c8a4087622a968a890c3bbcb10a33149a5123a4d0a955b64c774240e4c9768dc"
+        ],
+        "group_sha256": "973039f22db50fa16db88cd4900997a96f39f071ba06f578a7c5cfa7f89a27b6",
+        "label": "K03"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "16d8977006023ac77f20a46d5057b1deee97225e2fdd510b34d5d7144365c34d",
+          "69c1860b26fe21075e63e33cad86fd1d33c9b9b3c0ad549a3ae578d6a9eeba87",
+          "d9bfc20b2757f6afd72a6db648da7d760023ad6c9a8028f18719315131be2854"
+        ],
+        "group_sha256": "111283f613d7d36dc5cceafd23f6594bd4bd1cf4a99140527ecf6173f1907a95",
+        "label": "K04"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "9b5861769dbf565f422f140bc7dd8da4c70c6446f7c68dd27b12db99e9fc1033",
+          "a7c54ee37db4d7b7c545da86cb672b1c36417b76b01a60e650e27bb575202762",
+          "ca872ec969aabadfc69b741c5ef314886547552305dc1c3fc920a0e2d4b4614a"
+        ],
+        "group_sha256": "7d37ac23569f85d876173e12629a032cb7b2832328a8803b18938d5000eabda1",
+        "label": "K03"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "048cb85a5bff119a45f3fd5847a9d003e51155ba7dcc5f255ed7e5bccc6c7099",
+          "da390ef5a4d619205f127d28da6d8b400dfb103c865eab52553f0e7874028c12",
+          "fd26e3a53e577e9fb78ae1f77c588e73aa79293532d3addc3f9ef2174813b8c1"
+        ],
+        "group_sha256": "2907e985930c8be32fb78aaa7c1b689fc7f647f0f90d951e197f79e952f04674",
+        "label": "K02"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "2a876184b2e9f4927d10882e92898648cc402a349c08a4aa9288c7389a303d58",
+          "4044379361468435d8cf2a97150ad224bef01696f9bbf693e2c3e8de0173dc47",
+          "bd50e031deebf919ce6949a4e635bf6383e8d0ee8c396b01cc7a8d141cb774b4"
+        ],
+        "group_sha256": "c69d8956632790bd4853bda16695c3df5edcb0e95c6f9af4390e32c4c99d795f",
+        "label": "K05"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "25410a838428874922219a15c3ae1e77e1267fbc809542275ab3c5dad8b12161",
+          "663d3a841edcede6036f0851c897864b1556bf59e97cd411c713a6cb0daaa3d7",
+          "dd262ff607169b460e4eb80df65ffd61eba2fd89e4be2c92c286648f74dc3bbb"
+        ],
+        "group_sha256": "44fc10cfc765699aa012ef7087e951c1fa0d2c4a0ba89609f9140e19c46f517c",
+        "label": "K01"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "0c8c8734c0ff2731f4ee965b2fbc752d0a4a71cd77b8b71b4b767391cf8e8b20",
+          "1c449e82db47342330e9b61df112f01f632ede1169629c204820da714cf8b6ba",
+          "6b5235959017a8c7e03cf6a359cef4bc2272c7e3ce524ee969b8a0c431f95c83"
+        ],
+        "group_sha256": "1a532845bde12687feebd929d5acaca60dc5b6cf0e5005330b3900f02523e470",
+        "label": "K05"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "23ffe0927b96216b69fc9f4c8baa3839272314c6805fa6f927c2aff95d3bc0bd",
+          "7351f45ecb1bb42cc30bdf2c080aedcb43864cd1bc44acad32b56668fd241969",
+          "76270ec2c35881fdb28238f8d2f227ff1515260ca494147f4818117725cc1fa9"
+        ],
+        "group_sha256": "85dd20cc7842f08647413e8ef5190ad90992b748f9ed47382cd4ab70d0dd231a",
+        "label": "K02"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "102935eb60afd07c6abb3c8016e37180ead9c30ebfe9d310d883e522ca4a82c2",
+          "421d6166ec94516e948ca8cc93504e097fa76ef48d170ab6daba36f9caa150a2",
+          "6b669451e42c285c7659ba0e1262437bdaa96a7c1fdc13dc39e07418829986a4"
+        ],
+        "group_sha256": "4699c9e3dc422743b53dd239be51dffff542834d496211b3968247d36f7519a6",
+        "label": "K01"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "0fb5ed33be4365104318a87b18f44fd66484ebfcd81247b17e149603968fd9f1",
+          "c4d492c25b66e255fab7c4cf6f31cc81f121289c9e9f71cf1e5514cb35bda3b4",
+          "de6b5bd317eb9d541782b98038612b34d0a0e16ba0f5e2cf11b3596c55ffe79a"
+        ],
+        "group_sha256": "5fb8f61b6ee5d329544ab61968f44a27a2303c737937f54c91f1cc1caae57a0f",
+        "label": "K03"
+      },
+      {
+        "aligned": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "attempts": 3,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "0dfb624dc14165d5f6a1e6f039d748cf72b667e0dc07e5a2fd5b1bb803a4e2dc",
+          "ba48c26e8d2500d8937d7f067b1fb16ef38b5b5429befce2078e02a1c42cde0e",
+          "e437926dc94fa6423bd0b4f2e43aa16d944fcdd4382d219edff7d2843db14e68"
+        ],
+        "group_sha256": "6c737facea14393562705aac6f252893439775b7b7a31cd620125f14b62a67dd",
+        "label": "K04"
+      }
+    ],
+    "summary": {
+      "both_methods_scoreable_groups": 14,
+      "groups_same": 15,
+      "known_both_scoreable_groups": 14,
+      "known_correct_accepts_both_scoreable": {
+        "aligned": 14,
+        "boxcrop": 4
+      },
+      "known_wrong_accepts_both_scoreable": {
+        "aligned": 0,
+        "boxcrop": 1
+      }
+    }
+  },
+  "note": "Both arms use the same capture IDs and source-frame hashes. Unknown pairing is computed from unknown_development rows grouped by source_identity_sha256. The sole boxcrop false accept is inside the 18-group common-scoreable subset.",
+  "schema": "r13-paired-development-audit-v1",
+  "unknown_development": {
+    "groups": [
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "2d2117e1ee14e069ea5d016ce820a42ec7dbfe38b8ebaa516f0a80a5a3c53ffc"
+        ],
+        "group_sha256": "2632e52c4eddf514e699c2bcfc603eb126fb7e20f4c6277801356cc9e43f8506",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "d4f6f66d9709fd95a75636257b63bc3f10d2f4f7461e7b381b803086afb4a660"
+        ],
+        "group_sha256": "0234a2e4b5da020e50f8ace4c58671384dd561228b2e5e9d7e8c6bf371a6726c",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "a92d56890bcdd3d42f0a25a825c279c77c6265041177761af0d255463e954223"
+        ],
+        "group_sha256": "8c2bd0ef570bf4fd4608b5e47af9f0b8cb5b5e6f68e99b7715b57886a3ad50ac",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "6599f86494d946d447dd01cc6fafc8d9d1649ce7ac3c844cdd731bcf8313cfd5"
+        ],
+        "group_sha256": "68880800d0ad54ff1b475261e2927cb65a1d7eaea35d8986a9e5df710541fb1a",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "f7f5653feb491517963d8cb9161370266ea7250320d46e3806bc0bff1c6c06d5"
+        ],
+        "group_sha256": "b311ecbff9d331b0f5c9b1e6e3d5d196f6a3e15771f1d75caf0a4cb3fb4a63b7",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "75cae637a029bc4f07468fe3a6fe8c48b79ff75112d97b2f92f163fef9b523fa"
+        ],
+        "group_sha256": "225d5c8cb21d2b653c2e7dd248428c83f1a9d46f88bc5170d8b79569aa775f82",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "13f4defcff4f97857c7779a68269376d4202690a760138e700cd47c4a2c3550e"
+        ],
+        "group_sha256": "6095ac536fdfff2b691037d37ad093c115c5577147a78465b29b6c26404514fd",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "69992c311d83f4f721b8e6c1c30a6d647f48f0a3bf694472fd77ceba1d8eda2b"
+        ],
+        "group_sha256": "ecf7b43da95b1d60687cb11e493816043e863c1a0aad71754276028917eeafad",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "1f92921e58cf5cb7ee49fa618460d5b68f01456b4e6a704419a1961f5e3e979b"
+        ],
+        "group_sha256": "6e63307fea5f924c395f40ff7c4333576f4d6c2de2d92be89c0c4b7489bb61d7",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "11e9ec56e5ab635355483ccc7857ba38808be7063c4e329502bb9ecba746c1a3"
+        ],
+        "group_sha256": "90ea8d1ce6953deaea3f796ca85a815a9a730e39aaa1db7bfd55b7b75cef21bb",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "36a2b7274f2041ebd60019f61a13018d6ae2110a3ad0854ebc34a744399d8270"
+        ],
+        "group_sha256": "76003f415ff6afac760adaf664f993b570bf5fa038c63d504ead4ff718873244",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "56b9178f4cb5fa432957a64224471790e7e0cddca5ada0f64a680d0021dde041"
+        ],
+        "group_sha256": "59dabf085e7adaaf1bd45ae1966fd9af51272959f12d92a1ae1e58bfdd687c16",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "8ffc7965ecb257018b6e19d1878e075f726a9fb617817c0197d003532ae1e8b4"
+        ],
+        "group_sha256": "1e69811660d32ca5e46cf79bd2ffa030bf400779cf1bb73c194de7576a1cf03b",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "a94153f7baa7832a2a4d581f31f39fb853e1cccd11c30990e670e5d42a884ca5"
+        ],
+        "group_sha256": "ed28c594847f2db17b6e42bf14dad545dfb6b96a6ec4c9cdf25005d287307440",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": true,
+          "decision_reason": "ACCEPTED_MAX_KNOWN_ABOVE_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K05",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "72b41315ebace674f864d36cde1b560eeb55dfae2c7d55532efd611b4cd2d9ea"
+        ],
+        "group_sha256": "73e3fe6e2b36491fe56f817b1dd34c83b53346b376604e9175c52813d19edfc7",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "59c2deb8a8673ca7a3348da4fd3352923217acf8f267e97c9e9c422ffb632464"
+        ],
+        "group_sha256": "cb61d875250be2903723927ab22f76c322077391ed64f2bbbd172efa50b10817",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "2f45f32a4a14b423df3bb90852e789c05be6fe5aab8977e80f6ef14cd943b463"
+        ],
+        "group_sha256": "4900c85fa0d726a7fea5f1ea333dc3a9b269dae410f5e945c8b000f8bc0d8694",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "30b367c53bb645338223da39d5de1e4298a5c34d2f1a056d88eaa500dca2731b"
+        ],
+        "group_sha256": "e2a91f50aa0a180d8ae9897604e19f6a9a02db5c2c8f1a84ceb0a1ec6f257aa4",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "a4c63f7645e702aa98a6035736cbdc3951c7e634b8b5ab5646f730dca4f9d3c5"
+        ],
+        "group_sha256": "3ce787465677dc93adece10e6e0ad2e060b0d8bdc1f918b4c71532baddf7bf19",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "a1492a600f1e2dfefd58aee6fa6459fe3a0367a376b04366d24374f89fd070bc"
+        ],
+        "group_sha256": "4e1685851b69ff8eae9c6aefe68c71b00af107445b9b2690a4eafa9ea9b05d43",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "2867a6ab66519a2b6a01eec6ea2c25cc339a670e345a4b7deddbe09f2b2c3d17"
+        ],
+        "group_sha256": "f452b8fa2a875a9ba6f197e7f2eb542b97c2f50c6e2d921e3efade7b309c6e60",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "93c3295948294ee37ec830cd8df611150667123897b39aec942bf83208ec1caf"
+        ],
+        "group_sha256": "4abcfed8a2fada7d594500dd0ac3d7c118c06b41fd353ff9199d2df73935ef5b",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "b0808ea0f5ee585b2f5571c7a2ac5dcf45d0d8554b70d03ae4c926c1b1fa551b"
+        ],
+        "group_sha256": "2ae7ddc67e66448122fcb1c4e14b1583fd935303897ddb169d28bd812afc5a0a",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "e49ce4ed3776697209a2e85681325061da59073c98303cd94d73ef663edbf134"
+        ],
+        "group_sha256": "08a8253c18f2ab6327b8f8c9178d1df40b30dc9d033611315a288c2b8f56f2bc",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K04",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "57c2f298141b39988530c3386495d6ba67d98f0518a06aa4f305f83c1fe96b08"
+        ],
+        "group_sha256": "1e137b5093b6b9c6d4a320d00d0eeda6058a671ae7b05ae72f51c55bb1d9027c",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K01",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "b89c90a1f29efb9288862b95798b9f26b084af36a7815d197130d7413c4fa91d"
+        ],
+        "group_sha256": "d4aadff28de261039dc04914a8d26ce62dd2c082397b967bdc7952619b6bcb64",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "97a301006c031f93bd5ebddaf05cc464add94de66bbb737c5dd6624cca1163f2"
+        ],
+        "group_sha256": "4063b4236a2e58f1c046a2434f4862341b1dddbddca8ea652721317286aa4321",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "3e42841e4e04c0714c01ddba1db7111c9ac09c56589bc9246c17a781c6d817e4"
+        ],
+        "group_sha256": "c82be7c2eb0617f119a9c4b73b91e19f2aa1605291e4c08beca9ba5210ff7a5e",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K02",
+          "scoreable": true
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "REJECTED_BELOW_UNKNOWN_CALIBRATION_THRESHOLD",
+          "raw_top1": "K03",
+          "scoreable": true
+        },
+        "frame_hashes": [
+          "fe1c806a35645576053a5ed6908072d7fe6a1eaf32adc92c0a23749ea20ceff8"
+        ],
+        "group_sha256": "1774a7c2703e18fc5720f66f6067a5c7273f524bfad888c20e0737ddf927a1f1",
+        "label": "OTHER"
+      },
+      {
+        "aligned": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "attempts": 1,
+        "boxcrop": {
+          "accepted": false,
+          "decision_reason": "NO_SCOREABLE_FACE_INPUT",
+          "raw_top1": null,
+          "scoreable": false
+        },
+        "frame_hashes": [
+          "55002a7262997f59d12803383e3c78230ba0a3e6751a819d344e27ada55c58e8"
+        ],
+        "group_sha256": "b35a2afc4d0da9c9adeb64cddad77dae8258eb4a81e3bb54aed30be4624ebc6a",
+        "label": "OTHER"
+      }
+    ],
+    "summary": {
+      "both_methods_scoreable_groups": 18,
+      "boxcrop_false_accept_locations": [
+        {
+          "fomo_scoreable": true,
+          "group_sha256": "73e3fe6e2b36491fe56f817b1dd34c83b53346b376604e9175c52813d19edfc7",
+          "in_both_scoreable_intersection": true,
+          "yunet_scoreable": true
+        }
+      ],
+      "false_accept_group_hashes": {
+        "aligned": [],
+        "boxcrop": [
+          "73e3fe6e2b36491fe56f817b1dd34c83b53346b376604e9175c52813d19edfc7"
+        ]
+      },
+      "groups_same": 30,
+      "unknown_both_scoreable_groups": 18,
+      "unknown_false_accepts_all_groups": {
+        "aligned": 0,
+        "boxcrop": 1
+      },
+      "unknown_false_accepts_both_scoreable_groups": {
+        "aligned": 0,
+        "boxcrop": 1
+      },
+      "unknown_identity_groups": 30,
+      "unknown_scoreability_cross_tab": {
+        "boxcrop=False;aligned=False": 10,
+        "boxcrop=True;aligned=False": 2,
+        "boxcrop=True;aligned=True": 18
+      }
+    }
+  }
+}

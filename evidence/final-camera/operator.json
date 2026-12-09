@@ -1,0 +1,48 @@
+{
+  "program_sha256": "cc88869d6601ecda483352593dcc16b45f4a1ded0ff87770b44d4bf13ab5301b",
+  "unique_frames": 3,
+  "model_calls": 3,
+  "rows": [
+    {
+      "number": 1,
+      "frame_id": "21e307dd49ff47beb90c155dca5fb6af",
+      "status": "KNOWN_IDENTITY",
+      "name": "George W. Bush",
+      "identity_id": "K01",
+      "score": 0.8331412,
+      "face_count": 1,
+      "model_ran": true,
+      "flip_ms": 18.767,
+      "identity_ms": 3144.585,
+      "recovered_allocation": false
+    },
+    {
+      "number": 2,
+      "frame_id": "57dd06a8e00347a993ace06f04b8eee4",
+      "status": "KNOWN_IDENTITY",
+      "name": "George W. Bush",
+      "identity_id": "K01",
+      "score": 0.8458882,
+      "face_count": 1,
+      "model_ran": true,
+      "flip_ms": 18.766,
+      "identity_ms": 3153.166,
+      "recovered_allocation": false
+    },
+    {
+      "number": 3,
+      "frame_id": "7fda917dde8b4de99009352c5699e67a",
+      "status": "KNOWN_IDENTITY",
+      "name": "George W. Bush",
+      "identity_id": "K01",
+      "score": 0.847614,
+      "face_count": 1,
+      "model_ran": true,
+      "flip_ms": 18.772,
+      "identity_ms": 3162.71,
+      "recovered_allocation": false
+    }
+  ],
+  "target_index": 0,
+  "stream_sha256": "cf98e489a5b0fdd32a562c63a816e35f4c7a59ccc8694165eb3d3d249c01e990"
+}

@@ -1,0 +1,126 @@
+{
+  "source": {
+    "source_file": "screen-faces-rerun.json",
+    "source_sha256": "3a9d398c0866d2921b7f4ba2ebf65ae28d3b7311cddb9829b2921c360b9b60fc",
+    "json_pointer": "/live_phase"
+  },
+  "method": "Phase order is preserved. Portrait IDs A–C replace source labels. A contiguous repeat of the same portrait is a continued hold. Saved counts use new_sightings. Each verified pair passed jpeg_hash_ok and observation_hash_ok. Indices are zero-based within the source array.",
+  "totals": {
+    "distinct_portraits": 3,
+    "separate_presentations": 4,
+    "saved_presentation_images": 4,
+    "images_per_presentation_min": 1,
+    "images_per_presentation_max": 1,
+    "blank_intervals": 5,
+    "saved_blank_images": 0,
+    "continued_hold_seconds": [
+      4
+    ],
+    "saved_images_during_continued_hold": 0,
+    "linked_frames": 240,
+    "preview_jpegs": 242,
+    "verified_image_observation_pairs": 4
+  },
+  "phase_records": [
+    {
+      "index": 0,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4,
+      "new_images": 0,
+      "paired_frames": 20,
+      "preview_jpegs": 20,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 1,
+      "portrait": "A",
+      "phase": "presentation",
+      "seconds": 7,
+      "new_images": 1,
+      "paired_frames": 24,
+      "preview_jpegs": 24,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 2,
+      "portrait": "A",
+      "phase": "continued_hold",
+      "seconds": 4,
+      "new_images": 0,
+      "paired_frames": 13,
+      "preview_jpegs": 13,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 3,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 5,
+      "new_images": 0,
+      "paired_frames": 29,
+      "preview_jpegs": 29,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 4,
+      "portrait": "B",
+      "phase": "presentation",
+      "seconds": 8,
+      "new_images": 1,
+      "paired_frames": 18,
+      "preview_jpegs": 18,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 5,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 5,
+      "new_images": 0,
+      "paired_frames": 28,
+      "preview_jpegs": 28,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 6,
+      "portrait": "C",
+      "phase": "presentation",
+      "seconds": 8,
+      "new_images": 1,
+      "paired_frames": 31,
+      "preview_jpegs": 31,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 7,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 5,
+      "new_images": 0,
+      "paired_frames": 29,
+      "preview_jpegs": 29,
+      "verified_image_observation_pairs": 0
+    },
+    {
+      "index": 8,
+      "portrait": "A",
+      "phase": "presentation",
+      "seconds": 7,
+      "new_images": 1,
+      "paired_frames": 24,
+      "preview_jpegs": 25,
+      "verified_image_observation_pairs": 1
+    },
+    {
+      "index": 9,
+      "portrait": "blank",
+      "phase": "blank",
+      "seconds": 4,
+      "new_images": 0,
+      "paired_frames": 24,
+      "preview_jpegs": 25,
+      "verified_image_observation_pairs": 0
+    }
+  ]
+}
