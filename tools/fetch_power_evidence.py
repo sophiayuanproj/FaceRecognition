@@ -10,9 +10,8 @@ import urllib.request
 NAME = "Nicla_R19_Mac_Return_Belkin_10_Pairs_Final.zip"
 SHA256 = "66f9d14dd4b75b87d79d974cd28dc17492c5f3625db6edbc3255911e347e2356"
 SIZE = 41332455
+URL = "https://github.com/sophiayuanproj/FaceRecognition/releases/download/research-assets-2026-11-22/" + NAME
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "workflow"))
-from github_release_assets import find_archive
 
 
 def main() -> int:
@@ -22,7 +21,7 @@ def main() -> int:
     pending = target.with_suffix(".zip.part")
     if not target.exists():
         try:
-            request = urllib.request.Request(find_archive(NAME, SIZE, SHA256), headers={"User-Agent": "Nicla-research-assets"})
+            request = urllib.request.Request(URL, headers={"User-Agent": "Nicla-research-assets"})
             with urllib.request.urlopen(request, timeout=60) as source, pending.open("wb") as output:
                 size = 0
                 while block := source.read(1024 * 1024):
